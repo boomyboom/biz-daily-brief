@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-06",
+  "generated_at_kst": "2026-12-06T12:00:36+09:00",
+  "mode": "new",
+  "headline": "홈헬스케어 AI는 환자보다 기관의 기록 시간을 먼저 판다",
+  "insights": [
+    {
+      "title": "홈헬스케어 AI는 환자 앱보다 기관의 기록 시간을 먼저 판다",
+      "summary": "Roger Healthcare는 홈헬스케어 기관을 대상으로 방문 기록, 임상 문서, 코딩과 접수 흐름을 자동화한다. 2026년 12월 3일 공식 발표와 독립 보도에서 총 조달액 3,000만 달러가 확인됐지만, 회사가 제시한 문서화 시간 단축과 이용 기관 수는 독립 감사 수치가 아니다.",
+      "takeaway": "AI 기능을 팔기 전에 기관이 같은 인력으로 더 많은 방문과 청구 업무를 처리할 여지가 생기는지 측정한다.",
+      "source_type": "blog",
+      "source_name": "Roger Healthcare 공식 발표와 Home Health Care News",
+      "source_url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+    },
+    {
+      "title": "의료 AI는 한 지점에서 사람의 승인 루프를 고정한 뒤 확장한다",
+      "summary": "Vituity와 Hello Patient는 캘리포니아의 Jovive Health 긴급진료 클리닉 한 곳에서 AI가 전화를 받고 예약과 문진을 돕는 파일럿을 시작했다. AI임을 밝히고 임상 질문은 의료진에게 넘기며, 결과를 측정한 뒤 2027년 신규 클리닉 확장을 검토하는 구조다. 가격과 성과는 공개되지 않았다.",
+      "takeaway": "의료 자동화는 기능 수보다 자동 처리 범위, 사람에게 넘길 조건과 측정 지표를 먼저 고정한다.",
+      "source_type": "blog",
+      "source_name": "Hello Patient 공식 발표",
+      "source_url": "https://home.hellopatient.com/resources/newsroom/press-releases/vituity-hello-patient-jovive-urgent-care"
+    },
+    {
+      "title": "돌봄비는 제공자와 결제자를 분리할 때 선물이 된다",
+      "summary": "Respitely는 가족, 친구, 동료와 고용주가 전문 재가 돌봄비를 보태고, 기존 홈케어 기관이 돌봄을 계속 제공하도록 CareGifting을 운영한다. CareGift는 59달러부터 시작하고 조정이 포함된다. 공개 가격은 상품 시작가이며 Respitely 매출이나 반복 구매율은 공개되지 않았다.",
+      "takeaway": "서비스를 받는 사람과 돈을 보내는 사람을 분리하고, 선물 단위와 조정 책임을 함께 가격표에 적는다.",
+      "source_type": "blog",
+      "source_name": "Respitely 공식 CareGifting 페이지",
+      "source_url": "https://respitelycares.com/"
+    }
+  ],
+  "trends": [
+    {
+      "theme": "헬스케어 AI의 판매 단위가 기록에서 코딩과 접수까지 넓어진다",
+      "summary": "Roger Healthcare는 방문 문서화에서 출발해 의료 코딩과 신규 환자 접수로 확장하는 기관용 흐름을 제시한다. 기능 확장 자체가 매출이나 효과를 보장하는 것은 아니며, 기관의 실제 승인과 청구 흐름을 함께 확인해야 한다.",
+      "why_now": "2026년 12월 3일 조달 발표와 함께 기관용 고객 확대, 기존 업무 자동화 확장 계획이 공개됐다.",
+      "source_url": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/"
+    },
+    {
+      "theme": "의료 AI 도입은 전면 교체보다 한 지점 파일럿과 승인 규칙으로 시작한다",
+      "summary": "Vituity와 Hello Patient는 한 클리닉에서 전화 응대, 예약과 문진을 자동화하고 AI 고지와 의료진 이관 조건을 둔다. 파일럿이 성공하면 신규 클리닉으로 넓힌다는 단계적 계획이다.",
+      "why_now": "긴급진료의 전화와 접수는 반복 업무이지만 임상 판단과 연결되므로 자동화 범위와 사람의 책임을 분리한 뒤 확장할 필요가 있다.",
+      "source_url": "https://www.prnewswire.com/news-releases/vituity-puts-ai-agents-at-the-urgent-care-front-door-to-improve-patient-communications-302956634.html"
+    },
+    {
+      "theme": "돌봄 시장에서 결제자는 이용자 가족과 조직으로 분산된다",
+      "summary": "Respitely는 기존 홈케어 제공자를 바꾸지 않고 가족과 친구, 지역사회와 고용주가 CareGift 또는 Care Bouquet로 비용을 보태게 한다. 돌봄 제공자, 조정자와 비용 부담자를 분리한 구조다.",
+      "why_now": "11월 24일 공개된 제휴는 네 개 주의 다섯 Comfort Keepers 지점에서 시작됐고, 59달러부터 시작하는 공개 상품을 제시했다.",
+      "source_url": "https://respitelycares.com/news/respitely-comfort-keepers-put-care-on-their-gift-list-2026"
+    }
+  ],
+  "cases": [
+    {
+      "who": "Roger Healthcare, 미국",
+      "what": "홈헬스케어 기관의 방문 기록, 임상 문서, 코딩과 접수를 자동화하는 기관용 AI 플랫폼",
+      "how": "방문 중 대화를 기록해 OASIS 평가와 임상 노트를 만들고, 빠진 항목과 불일치를 표시한 뒤 기관 전자의무기록에 검토용으로 넣는다. 독립 보도에 따르면 최종 검토는 임상가가 맡는다.",
+      "numbers": "공식 발표와 독립 보도에서 총 조달액 3,000만 달러가 확인된다. Home Health Care News는 이번 Series A를 2,450만 달러, 누적 3,000만 달러로 보도했고 Fortune은 3,000만 달러 Series A로 보도해 라운드 금액 표현은 충돌한다. 회사는 문서화 시간이 2시간에서 15분으로 줄고, 400만 건 이상 방문 기록과 350곳 이상 기관을 처리했다고 밝혔다. 시간 절감과 이용 규모는 회사 주장이다.",
+      "source_url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+    },
+    {
+      "who": "Vituity와 Hello Patient, 미국",
+      "what": "긴급진료 클리닉의 전화, 예약과 문진을 AI 에이전트가 돕는 파일럿",
+      "how": "캘리포니아 Cameron Park의 Jovive Health 클리닉 한 곳에서 AI가 전화를 받고 예약과 일상 문의를 처리하며 대화형 문진을 진행한다. AI임을 밝히고 임상 질문은 Vituity 의료진에게 넘긴다.",
+      "numbers": "2026년 12월 공식 발표 기준 한 클리닉에서 시작했고, Vituity는 9,000명 이상의 임상가가 참여하는 의료 파트너십이라고 설명한다. 파일럿 성공 시 2027년 신규 긴급진료 클리닉에 확대할 계획이며, 가격과 환자 처리량과 성과는 공개되지 않았다.",
+      "source_url": "https://home.hellopatient.com/resources/newsroom/press-releases/vituity-hello-patient-jovive-urgent-care"
+    },
+    {
+      "who": "Respitely와 Comfort Keepers, 미국",
+      "what": "가족과 지역사회가 기존 재가 돌봄비를 선물하고, 홈케어 기관은 서비스를 계속 제공하는 CareGifting 플랫폼",
+      "how": "Respitely가 CareGift와 Care Bouquet를 통해 결제를 모으고 조정하며, Comfort Keepers의 참여 지점이 비의료 재가 돌봄을 제공한다. 서비스 수혜자와 비용을 보태는 사람, 돌봄 제공자를 분리한다.",
+      "numbers": "CareGift는 59달러부터 시작하고 조정이 포함된다. 2026년 11월 제휴는 인디애나, 켄터키, 텍사스와 플로리다 네 개 주의 다섯 지점에서 시작했다. 공개 상품 시작가는 Respitely 매출이 아니며, 반복 구매율과 조정 수수료는 공개되지 않았다.",
+      "source_url": "https://respitelycares.com/news/respitely-comfort-keepers-put-care-on-their-gift-list-2026"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Roger Healthcare 기록과 코딩 흐름",
+      "use": "방문 전 접수, 현장 기록과 청구 전 검수 중 어떤 반복 업무를 먼저 자동화할지 점검하는 참고 사례",
+      "source_url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+    },
+    {
+      "name": "Hello Patient AI 접수 파일럿",
+      "use": "AI 고지, 예약과 문진 자동화, 임상 질문의 사람 이관 조건을 한 지점에서 시험할 때 참고하는 운영 구조",
+      "source_url": "https://home.hellopatient.com/resources/newsroom/press-releases/vituity-hello-patient-jovive-urgent-care"
+    },
+    {
+      "name": "Respitely CareGifting",
+      "use": "서비스 수혜자와 가족, 동료와 고용주의 결제를 분리하고 조정 책임을 상품에 넣을 때 참고하는 가격 구조",
+      "source_url": "https://respitelycares.com/"
+    }
+  ],
+  "quote": {
+    "text": "AI는 임상가나 홈헬스케어 직원을 대체하기 위한 것이 아니다.",
+    "author": "Roger Healthcare 공동창업자 Yunus Ansari",
+    "source_url": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/"
+  },
+  "newsletter": {
+    "title": "헬스케어 AI는 환자보다 기관의 빈 시간을 먼저 판다",
+    "body_md": "오늘의 강한 후보는 Roger Healthcare다. 이 회사는 환자용 앱의 이용자를 늘리는 대신 홈헬스케어 기관의 문서화, 코딩, 접수 흐름을 묶어 판다. 2026년 12월 3일 총 조달액 3,000만 달러를 발표했고, 회사는 문서화 시간이 2시간에서 15분으로 줄었으며 400만 건 이상 방문 기록과 350곳 이상 기관을 처리했다고 밝혔다. 라운드 금액은 보도마다 표현이 달라 총 조달액만 확정하고 성과 수치는 회사 주장으로 표시한다. 지불자는 환자가 아니라 기관이다. 이어 Vituity의 한 클리닉 AI 접수 파일럿, Respitely의 59달러 CareGift를 비교하면 헬스케어 사업의 새 가격은 모델보다 반복 업무와 결제 책임에 붙는다. 독자는 7일 동안 고객의 접수, 기록, 승인 중 한 단계를 재고 줄어든 시간과 사람 검수량을 함께 측정한다."
+  },
+  "newsletter_candidates": [
+    {
+      "title": "홈헬스케어 AI는 환자보다 기관의 기록 시간을 먼저 판다",
+      "hook": "환자에게 새 앱을 설치하게 하기 전에 기관이 매일 다시 쓰는 기록부터 줄이면 누가 돈을 낼지가 선명해진다.",
+      "core_claim": "Roger Healthcare는 홈헬스케어 기관의 문서화에서 시작해 코딩과 접수로 확장하며, 환자 구독이 아니라 기관의 반복 업무를 판매 단위로 삼는다.",
+      "primary_case": "Roger Healthcare의 기관용 기록, 코딩과 접수 자동화",
+      "public_number": "총 조달액 3,000만 달러, 회사 주장상 문서화 2시간에서 15분, 400만 건 이상 방문 기록, 350곳 이상 기관",
+      "payer": "홈헬스케어 기관과 에이전시가 잠재적인 소프트웨어 구매자이며 환자 개인의 구독 모델은 확인되지 않았다.",
+      "seven_day_action": "기관 세 곳의 접수, 현장 기록과 청구 전 검수 시간을 비식별 템플릿으로 측정하고 사람 검수량까지 함께 적는다.",
+      "source_urls": [
+        "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back",
+        "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/",
+        "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/"
+      ]
+    },
+    {
+      "title": "의료 AI의 첫 계약은 전면 자동화가 아니라 한 지점 파일럿이다",
+      "hook": "의료 현장에 AI를 넣는 첫 단계는 기능을 많이 붙이는 일이 아니라 사람이 개입할 경계를 정하는 일이다.",
+      "core_claim": "Vituity와 Hello Patient는 한 긴급진료 클리닉에서 전화, 예약과 문진을 자동화하고 AI 고지와 임상 질문의 의료진 이관을 고정한 뒤 확장을 검토한다.",
+      "primary_case": "Vituity와 Hello Patient의 Jovive Health 한 클리닉 파일럿",
+      "public_number": "한 클리닉에서 시작, Vituity 9,000명 이상 임상가, 2027년 신규 클리닉 확대 계획. 가격과 성과는 미공개",
+      "payer": "긴급진료 클리닉 운영자인 의료기관이 잠재적인 구매자이며 환자에게 별도 AI 구독료를 받는 구조는 확인되지 않았다.",
+      "seven_day_action": "고객 응대에서 자동화할 문의, 사람에게 넘길 조건과 성공 지표를 한 장으로 정하고 한 지점에서만 측정한다.",
+      "source_urls": [
+        "https://home.hellopatient.com/resources/newsroom/press-releases/vituity-hello-patient-jovive-urgent-care",
+        "https://www.prnewswire.com/news-releases/vituity-puts-ai-agents-at-the-urgent-care-front-door-to-improve-patient-communications-302956634.html"
+      ]
+    },
+    {
+      "title": "돌봄비를 선물로 만들면 결제자가 늘어난다",
+      "hook": "돌봄을 받는 사람이 돈을 내야 한다는 전제를 풀면 가족과 동료가 비용의 일부를 나눠 낼 수 있다.",
+      "core_claim": "Respitely는 기존 홈케어 제공자를 바꾸지 않고 CareGift와 Care Bouquet로 가족, 지역사회와 고용주의 결제를 모아 돌봄비를 조정한다.",
+      "primary_case": "Respitely와 Comfort Keepers의 CareGifting 제휴",
+      "public_number": "CareGift 59달러부터, 네 개 주 다섯 Comfort Keepers 지점에서 시작, 조정 포함",
+      "payer": "가족, 친구, 동료, 지역사회와 고용주가 비용을 보태는 결제자이며, Comfort Keepers는 돌봄을 제공하고 Respitely는 조정한다.",
+      "seven_day_action": "한 서비스의 수혜자, 결제자와 제공자를 나눠 적고 일회권, 반복권과 공동 모금 중 결제 의향이 높은 단위를 확인한다.",
+      "source_urls": [
+        "https://respitelycares.com/",
+        "https://respitelycares.com/ck",
+        "https://respitelycares.com/news/respitely-comfort-keepers-put-care-on-their-gift-list-2026"
+      ]
+    }
+  ],
+  "variants": {
+    "blog": {
+      "title": "홈헬스케어 AI는 환자보다 기관의 기록 시간을 먼저 판다",
+      "body_md": "홈헬스케어에서 AI의 첫 고객은 환자가 아니라 기관입니다. 간호사가 방문을 끝낸 뒤 차트와 청구 문서를 다시 쓰는 시간이 줄어들면 같은 인력으로 더 많은 방문을 수용할 여지가 생기기 때문입니다. Roger Healthcare의 최근 공개 자료는 이 지점을 제품이 아니라 업무 흐름으로 보여줍니다.\\n\\nRoger는 2026년 12월 3일 홈헬스케어 AI 플랫폼에 총 3,000만 달러를 조달했다고 발표했습니다. Home Health Care News는 이번 Series A를 2,450만 달러, 누적 조달액 3,000만 달러로 전했지만 Fortune은 3,000만 달러 Series A라고 보도했습니다. 라운드 금액 표현이 달라 이번 글에서는 공통으로 확인되는 총 조달액만 사용합니다. 투자금은 매출이 아닙니다.\\n\\n회사가 공개한 서비스는 방문 대화를 기록해 OASIS 평가와 임상 노트를 만들고, 빠진 항목을 표시한 뒤 기관 전자의무기록에 검토용으로 넣습니다. 코딩과 신규 환자 접수도 같은 흐름에 붙입니다. 회사는 문서화 시간이 2시간에서 15분으로 줄고 400만 건 이상의 방문 기록과 350곳 이상의 기관을 처리했다고 말합니다. 이 시간 절감과 이용 규모는 회사가 제시한 수치이며 독립 감사 결과는 아닙니다.\\n\\n그래도 돈의 흐름은 선명합니다. Roger가 환자에게 건강관리 구독료를 받는 구조가 아니라 홈헬스케어 기관이 기록, 코딩과 접수의 반복 작업을 줄이는 소프트웨어를 구매합니다. 기관은 절감된 시간을 곧바로 이익으로 바꿀 수 있다고 단정할 수 없지만 직원이 문서를 마무리하는 밤 시간을 줄이고 방문 수용 능력을 검토할 근거는 얻습니다. AI가 간호사를 대신한다고 쓰지 않는 이유도 여기에 있습니다. 독립 보도에서 회사 공동창업자는 최종 검토는 임상가가 맡는다고 설명했습니다.\\n\\n작은 사업자도 같은 순서로 적용할 수 있습니다. 첫째, 고객의 업무를 기능 이름이 아니라 한 건이 끝나는 흐름으로 적습니다. 방문 전 접수, 현장 기록과 청구 전 검수 중 하나를 골라 담당자, 반복 입력 횟수와 소요 시간을 7일간 기록합니다.\\n\\n둘째, 가격을 좌석 수가 아니라 줄어든 반복 업무에 맞춰 시험합니다. 월 구독을 바로 정하지 말고 고객 세 곳에 비식별 템플릿으로 파일럿을 제안해 한 건당 절감 시간, 사람이 고친 문장 수와 청구 누락 건수를 함께 기록합니다. 시간이 줄어도 오류 검수가 늘면 상품이 된 것이 아니므로 두 지표를 함께 봐야 합니다.\\n\\n오늘 확인된 결론은 간단합니다. 헬스케어 AI의 가격은 모델 이름보다 기관이 매일 다시 쓰는 문서와 그 문서를 승인하는 책임의 경계에서 시작합니다.\\n\\n출처\\n\\n[Roger Healthcare 공식 발표](https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back)\\n[Home Health Care News](https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/)\\n[Fortune](https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/)\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    },
+    "threads": [
+      "홈헬스케어 AI의 첫 고객은 환자가 아니라 기관이다. Roger Healthcare는 방문 기록, 코딩과 접수의 반복 업무를 기관용 소프트웨어로 묶었다. 환자에게 새 구독을 파는 대신 기관이 같은 인력으로 더 많은 업무를 처리할 여지를 파는 구조다.",
+      "Roger는 2026년 12월 3일 총 조달액 3,000만 달러를 발표했다. 회사는 문서화 시간이 2시간에서 15분으로 줄고 400만 건 이상 방문 기록과 350곳 이상 기관을 처리했다고 밝혔다. 시간 절감과 이용 규모는 회사 주장으로, 투자금은 매출이 아니다.",
+      "Home Health Care News는 Roger가 기록에서 의료 코딩과 신규 환자 접수로 넓어진다고 전했다. 독립 보도에서 회사 공동창업자는 최종 결과를 임상가가 검토한다고 설명했다. 의료 AI의 가격은 모델보다 승인 루프와 청구 흐름에 붙는다.",
+      "작은 사업자는 접수, 기록, 청구 전 검수 중 한 단계만 골라 7일간 시간을 재면 된다. 절감 시간뿐 아니라 사람이 고친 문장 수와 누락 건수도 함께 기록하고, 고객 세 곳에서 건당 요금과 월 구독을 비교한다.\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    ],
+    "instagram": {
+      "caption": "헬스케어 AI의 첫 고객은 환자가 아니라 기관일 수 있습니다.\\n\\nRoger Healthcare는 홈헬스케어 기관의 방문 기록, 임상 문서, 코딩과 접수를 자동화하는 소프트웨어를 만듭니다. 회사는 2026년 12월 3일 총 조달액 3,000만 달러를 발표했고, 문서화 시간이 2시간에서 15분으로 줄었다고 밝혔습니다. 400만 건 이상 방문 기록과 350곳 이상 기관도 회사가 제시한 수치이며 독립 감사 수치는 아닙니다.\\n\\nVituity와 Hello Patient는 한 긴급진료 클리닉에서 전화, 예약과 문진 AI를 시험합니다. AI임을 밝히고 임상 질문은 의료진에게 넘긴 뒤 결과를 측정합니다. Respitely는 기존 홈케어 기관을 바꾸지 않고 가족, 친구, 동료와 고용주가 돌봄비를 보태게 합니다. CareGift는 59달러부터 시작합니다.\\n\\n세 사례의 공통점은 모델 이름이 아니라 반복 업무와 결제 책임에 가격을 붙인다는 점입니다. 내 사업에서는 접수, 기록, 승인 중 한 단계를 7일간 재고 줄어든 시간과 사람 검수량을 함께 기록해 보세요.\\n\\n출처: Roger Healthcare, Home Health Care News, Fortune, Hello Patient, PR Newswire, Respitely\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)",
+      "hashtags": "#헬스케어비즈니스 #홈헬스케어 #의료AI #시니어비즈니스 #돌봄비즈니스 #B2B소프트웨어 #가격전략 #서비스운영",
+      "cards": [
+        "헬스케어 AI\\n환자보다 기관의 시간을 먼저 판다",
+        "Roger Healthcare\\n방문 기록, 코딩과 접수를\\n기관용 AI 흐름으로 묶습니다",
+        "공개된 숫자\\n총 조달액 3,000만 달러\\n문서화 2시간에서 15분은 회사 주장",
+        "Vituity와 Hello Patient\\n한 클리닉에서 전화, 예약과 문진을 시험\\nAI 고지와 의료진 이관 조건을 둡니다",
+        "Respitely CareGifting\\nCareGift 59달러부터\\n가족과 동료가 돌봄비를 보탭니다",
+        "숫자의 성격을 나누기\\n투자금은 매출이 아닙니다\\n파일럿은 성과가 아닙니다",
+        "내 사업에 적용\\n접수, 기록, 승인 중 한 단계\\n7일간 시간과 검수량을 측정하기"
+      ]
+    },
+    "youtube": {
+      "title": "홈헬스케어 AI는 기록 시간을 먼저 판다",
+      "hook": "헬스케어 AI의 첫 고객은 환자가 아니라 기관일 수 있습니다.",
+      "script": "헬스케어 AI라고 하면 환자용 앱이나 건강 상담부터 떠올리기 쉽습니다. 하지만 지금 돈이 붙는 자리는 환자 화면 뒤에 있는 기관의 기록, 접수와 청구 흐름일 수 있습니다.\\n\\nRoger Healthcare는 홈헬스케어 기관을 대상으로 방문 대화 기록, 임상 문서, 의료 코딩과 신규 환자 접수를 자동화합니다. 2026년 12월 3일 총 조달액 3,000만 달러를 발표했는데, 이 투자금은 매출이 아니라 사업 확장을 위한 자금입니다.\\n\\n회사가 공개한 서비스 흐름은 단순한 음성 메모와 다릅니다. 방문 중 대화를 받아 OASIS 평가와 임상 노트를 만들고, 빠진 항목을 표시한 뒤 기관의 전자의무기록에 검토용으로 넣습니다. 코딩과 접수 자료도 이어 붙입니다. 회사는 문서화 시간이 2시간에서 15분으로 줄고 400만 건 이상의 방문 기록과 350곳 이상의 기관을 처리했다고 밝혔습니다. 이 수치는 회사 주장으로 표시해야 합니다.\\n\\n보도마다 Series A 금액 표현은 달랐습니다. Home Health Care News는 2,450만 달러 Series A와 누적 3,000만 달러로 전했고, Fortune은 3,000만 달러 Series A라고 보도했습니다. 그래서 확인이 겹치는 총 조달액만 사용합니다. 숫자가 있다고 해서 회계상 매출이나 이익으로 바꾸면 안 됩니다.\\n\\n돈의 흐름은 분명합니다. 지불자는 환자가 아니라 홈헬스케어 기관과 에이전시입니다. 기관이 사는 것은 AI라는 이름이 아니라 같은 직원이 기록을 마치는 데 쓰는 시간과 청구 전 누락을 줄일 가능성입니다. 최종 결과는 임상가가 검토한다는 설명도 함께 있어 자동화와 책임의 경계가 남아 있습니다.\\n\\n이 흐름은 다른 의료 현장에서도 보입니다. Vituity와 Hello Patient는 캘리포니아의 Jovive Health 클리닉 한 곳에서 전화, 예약과 문진 AI를 시작했습니다. AI임을 밝히고 임상 질문은 의료진에게 넘깁니다. 파일럿 결과를 측정한 뒤 2027년 신규 클리닉으로 확대할 계획입니다. 가격과 성과는 공개되지 않았습니다.\\n\\n돌봄비의 결제 방식도 달라집니다. Respitely는 기존 홈케어 기관을 바꾸지 않고 가족, 친구, 동료와 고용주가 CareGift와 Care Bouquet로 비용을 보태게 합니다. CareGift는 59달러부터 시작하고 조정이 포함됩니다. 제공자와 조정자, 비용 부담자가 나뉘는 구조입니다.\\n\\n작은 사업자라면 세 가지를 바로 적어볼 수 있습니다. 첫째, 고객의 접수, 기록, 승인 중 한 단계에서 반복 입력 횟수와 소요 시간을 7일간 잽니다. 둘째, 자동화 뒤 사람이 고친 문장 수와 누락 건수를 같이 기록합니다. 셋째, 고객 세 곳에서 건당 요금과 월 구독 중 어떤 방식이 실제 결제 이유를 설명하는지 비교합니다. 헬스케어 AI의 가격은 모델 이름보다 반복 업무와 책임의 경계에서 시작됩니다.\\n\\n출처는 설명란에 남깁니다. Roger Healthcare 공식 발표, Home Health Care News, Fortune, Hello Patient, PR Newswire, Respitely 공식 페이지.\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    }
+  },
+  "sources_used": [
+    {
+      "name": "Roger Healthcare 공식 발표",
+      "url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+    },
+    {
+      "name": "Home Health Care News",
+      "url": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/"
+    },
+    {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/"
+    },
+    {
+      "name": "Roger Healthcare 공식 이미지",
+      "url": "https://cdn.prod.website-files.com/689723f763e7fd782e9a1d29/6aea3db0660d9fff1327a8f8_IMG_0297.JPG"
+    },
+    {
+      "name": "Hello Patient 공식 발표",
+      "url": "https://home.hellopatient.com/resources/newsroom/press-releases/vituity-hello-patient-jovive-urgent-care"
+    },
+    {
+      "name": "PR Newswire Vituity 발표",
+      "url": "https://www.prnewswire.com/news-releases/vituity-puts-ai-agents-at-the-urgent-care-front-door-to-improve-patient-communications-302956634.html"
+    },
+    {
+      "name": "Respitely 공식 CareGifting 페이지",
+      "url": "https://respitelycares.com/"
+    },
+    {
+      "name": "Respitely와 Comfort Keepers 제휴 발표",
+      "url": "https://respitelycares.com/news/respitely-comfort-keepers-put-care-on-their-gift-list-2026"
+    },
+    {
+      "name": "Respitely CareGifting 안내",
+      "url": "https://respitelycares.com/ck"
+    },
+    {
+      "name": "CareScout 2025 Cost of Care",
+      "url": "https://www.carescout.com/cost-of-care"
+    }
+  ],
+  "disclaimer": "⚠️ 본 콘텐츠는 공개된 자료를 요약, 재구성한 정보 제공용이며, 특정 수익이나 투자를 보장하지 않습니다. 인용된 사례와 수치는 각 출처의 주장일 수 있으며, 실행과 판단의 책임은 본인에게 있습니다."
+}
