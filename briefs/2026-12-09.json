@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-09",
+  "generated_at_kst": "2026-12-09T12:05:08+09:00",
+  "mode": "new",
+  "headline": "원격진료 기기는 진단보다 의사에게 보낼 증거에 가격을 붙인다",
+  "insights": [
+    {
+      "title": "Hearo는 진단 대신 의사에게 보낼 귀 이미지를 판다",
+      "summary": "Hearo Medical은 부모가 손가락에 끼운 카메라로 아이의 고막 이미지를 촬영하고, 원격진료 의사에게 공유하는 흐름을 만들었다. 회사 공식 사이트는 79달러 선주문가와 50초 안에 의사에게 보낼 수 있는 이미지를 안내하며, 진단 기기가 아니라고 명시한다. 회사 발표는 첫 50대를 My Pediatric Doctor 가족에게 판매하고 12월 7일 배송을 시작한다고 했지만, 12월 9일 공식 사이트에는 1월 15일까지 배송으로 표시되어 실제 판매와 배송 완료는 확인되지 않는다.",
+      "takeaway": "AI 진단을 약속하기 전에 고객이 전문가에게 넘길 증거와 다음 행동을 완성한다.",
+      "source_type": "media",
+      "source_name": "Hearo Medical 공식 사이트와 QC Healthcare 발표",
+      "source_url": "https://hearomed.com/"
+    },
+    {
+      "title": "PersonaBuild.ai는 목소리보다 결제와 정산을 상품으로 묶는다",
+      "summary": "PersonaBuild.ai는 강사, 상담가, 크리에이터가 자신의 지식과 목소리를 AI 분신으로 제공하도록 하고, 이용자가 선불 포인트로 분당 또는 1회 대화 단위로 결제하게 만든다. 음성은 1분 30엔에서 500엔, 문자는 1회 5엔에서 100엔이며, 운영사는 고정료와 판매 수수료를 뺀 금액을 다음 달 말 지급한다. 공개된 월 수익 예시는 실제 고객 성과가 아니라 모델 케이스다.",
+      "takeaway": "개인의 시간을 확장할 때 생성 기능보다 가격, 권리 표시와 월별 정산을 먼저 설계한다.",
+      "source_type": "media",
+      "source_name": "PersonaBuild.ai 공식 발표와 Glowlits 해설",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000001.000194384.html"
+    },
+    {
+      "title": "잠깐돌봄은 30분 단위 서비스에 복지기관 운영을 붙인다",
+      "summary": "잠깐돌봄은 병원 동행과 생활지원처럼 짧은 공백을 최소 30분에서 2시간 단위로 요청하고, 지역 복지기관이 돌보미 운영과 관리를 맡는 구조다. 공식 서비스 페이지는 1시간 내 매칭 성공률 94.4%와 고객 만족도 91%를 제시하지만 사업자와 협력기관이 공개한 수치이며 독립 검증은 확인하지 못했다. 이용자 부담금과 반복 결제 구조도 공개 원문만으로는 확인되지 않는다.",
+      "takeaway": "짧은 서비스일수록 앱보다 인력 검증, 업무 범위와 정산 규칙을 먼저 만든다.",
+      "source_type": "media",
+      "source_name": "서울신문과 잠깐돌봄 공식 서비스",
+      "source_url": "https://m.go.seoul.co.kr/news/plan/youngman_area_future/2026/05/15/20260515012003"
+    }
+  ],
+  "trends": [
+    {
+      "theme": "가정용 헬스케어는 진단보다 이미지와 의사 연결을 앞단에 둔다",
+      "summary": "Hearo는 부모가 촬영한 이미지를 의사에게 넘기는 흐름을 먼저 만들고 진단 AI는 규제 요건을 전제로 장기 계획으로 남겨뒀다.",
+      "why_now": "12월 초 파트너십과 79달러 선주문이 공개됐지만, 실제 판매량과 임상 성과는 아직 공개되지 않았다.",
+      "source_url": "https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html"
+    },
+    {
+      "theme": "AI 분신의 초기 제품은 음성 생성보다 거래 운영이다",
+      "summary": "PersonaBuild.ai는 가격 설정, 선불 포인트, 특상법 표시, 판매 관리와 월별 지급을 한 흐름으로 묶어 사용량 기반 상품을 설계한다.",
+      "why_now": "초기 비용과 월 기본료를 0원으로 두고 실제 사용이 있을 때만 고정료와 판매 수수료를 받는 구조를 공개했다.",
+      "source_url": "https://glowlits.com/articles/personabuild-ai-voice-avatar/"
+    },
+    {
+      "theme": "초단기 돌봄은 지역 복지기관을 운영 채널로 삼는다",
+      "summary": "잠깐돌봄은 일반 중개만 내세우지 않고 지역 복지기관이 돌보미를 관리하는 구조로 짧은 요청의 안전과 매칭을 보완한다.",
+      "why_now": "부산 북구 지역사회서비스 투자사업에 선정되어 운영 중이며 기존 장기 돌봄이 채우기 어려운 30분에서 1시간 공백을 겨냥한다.",
+      "source_url": "https://m.go.seoul.co.kr/news/plan/youngman_area_future/2026/05/15/20260515012003"
+    }
+  ],
+  "cases": [
+    {
+      "who": "Hearo Medical과 My Pediatric Doctor, 미국",
+      "what": "부모가 아이의 귀 이미지를 촬영해 원격진료 의사에게 공유하는 가정용 디지털 귀 카메라",
+      "how": "부모가 Hearo 앱의 안내를 따라 손가락 장착형 카메라로 이미지를 촬영하고, 한 번의 공유로 소아과 의사에게 전달한다. Hearo는 진단을 하지 않고 My Pediatric Doctor가 증상과 이미지를 검토해 다음 진료 단계를 제시한다.",
+      "numbers": "공식 사이트 선주문가는 79달러이며 첫 50대는 My Pediatric Doctor 가족 전용으로 발표됐다. 공식 사이트는 50초 안에 의사에게 보낼 이미지를 만들 수 있다고 안내한다. 실제 판매량, 임상 정확도, 반품률과 기기 보험 보장 여부는 공개되지 않았다.",
+      "source_url": "https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html"
+    },
+    {
+      "who": "PersonaBuild.ai와 액세스 브라이트 엔터테인먼트, 일본",
+      "what": "전문가와 크리에이터의 지식과 목소리를 사용량 기반 AI 상담 상품으로 전환하는 플랫폼",
+      "how": "판매자가 음성 1분 또는 문자 1회 가격을 정하고 이용자는 선불 포인트로 결제한다. 운영사는 특상법 표시, 결제, 매출 관리와 월별 정산을 맡고, 판매자는 본인 지식과 말투를 등록한다.",
+      "numbers": "음성은 1분 30엔에서 500엔, 문자는 1회 5엔에서 100엔이다. 고정료는 음성 1분 15엔, 문자 1회 3엔이며 판매 수수료는 15%다. 월 수익 15만8500엔 사례는 회사의 모델 계산이며 실제 매출이 아니다.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000001.000194384.html"
+    },
+    {
+      "who": "잠깐돌봄과 부산북구장애인종합복지관, 한국",
+      "what": "병원 동행, 생필품 구매와 생활지원 요청을 30분에서 2시간 단위로 연결하는 지역 돌봄 플랫폼",
+      "how": "지역 복지기관이 돌보미 운영과 관리를 맡고, 플랫폼은 요청 내용, 거리와 활동 이력을 바탕으로 매칭을 돕는다. 서비스 공식 페이지는 정산과 모니터링 자동화를 강조한다.",
+      "numbers": "공식 서비스 페이지는 최소 30분, 최대 2시간 단위와 1시간 내 매칭 성공률 94.4%, 고객 만족도 91%를 제시한다. 서울신문은 부산 북구 지역사회서비스 투자사업 선정과 복지기관 직접 운영 구조를 보도했다. 이용자 부담금과 반복 이용률은 공개되지 않았다.",
+      "source_url": "https://care.bgogooma.com/"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Hearo",
+      "use": "가정에서 촬영한 건강 이미지를 전문가 검토로 넘기는 제품 흐름을 설계할 때 참고한다.",
+      "source_url": "https://hearomed.com/"
+    },
+    {
+      "name": "PersonaBuild.ai",
+      "use": "개인 지식과 목소리를 가격, 결제, 권리 표시와 정산까지 묶어 사용량 상품으로 시험할 때 참고한다.",
+      "source_url": "https://personabuild.ai/downloads/personabuild-avatar-manual-20261109.pdf#page=4"
+    },
+    {
+      "name": "잠깐돌봄",
+      "use": "짧은 생활지원 요청에 복지기관의 인력 검증과 운영 책임을 연결하는 구조를 참고한다.",
+      "source_url": "https://care.bgogooma.com/"
+    }
+  ],
+  "quote": {
+    "text": "An experience designed for parents, images parents can capture themselves, and a clear next step.",
+    "author": "Hearo Medical 공동창업자들",
+    "source_url": "https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html"
+  },
+  "newsletter": {
+    "title": "79달러 귀 카메라가 보여준 AI 서비스의 첫 결제",
+    "body_md": "오늘의 핵심은 AI가 무엇을 진단하거나 대신하느냐가 아니라, 다음 사람이 바로 판단할 수 있는 상태를 누가 만들고 돈을 내는가다. Hearo는 부모가 아이의 귀 이미지를 촬영해 의사에게 넘기는 기기를 79달러에 선주문으로 제시했다. 첫 50대와 배송 일정은 회사 발표와 공식 사이트의 표시가 달라 실제 판매 성과로 쓸 수 없지만, 가족이 기기값을 내고 진료 서비스가 별도로 이어지는 구조는 선명하다. 일본 PersonaBuild.ai도 음성 1분과 문자 1회 가격, 결제, 특상법 표시와 다음 달 정산을 한 묶음으로 판다. 작은 사업자는 AI 기능보다 고객이 다음 사람에게 넘겨야 하는 이미지, 기록 또는 결제 단위를 먼저 정하고, 7일간 전달 완료율과 재이용 의사를 측정해보면 된다."
+  },
+  "newsletter_candidates": [
+    {
+      "title": "원격진료 기기는 진단보다 의사에게 보낼 증거에 가격을 붙인다",
+      "hook": "79달러 귀 카메라가 파는 것은 진단 결과가 아니라 의사가 다음 판단을 할 수 있는 이미지다.",
+      "core_claim": "Hearo는 부모가 촬영한 귀 이미지를 원격진료 의사에게 넘기는 연결 구간을 상품으로 만들고, 진단은 의료진의 책임으로 남긴다.",
+      "primary_case": "Hearo Medical과 My Pediatric Doctor의 가정용 귀 이미지와 원격진료 연결",
+      "public_number": "선주문가 79달러, 첫 50대 전용 공급, 공식 사이트의 이미지 촬영 안내는 50초 이내",
+      "payer": "초기 기기 구매자는 가족이다. 진료비는 My Pediatric Doctor의 보험과 방문 또는 멤버십 구조로 별도 처리되며 Hearo 기기의 보험 보장과 반복 매출은 확인되지 않았다.",
+      "seven_day_action": "고객이 전문가에게 넘겨야 하지만 자주 빠뜨리는 증거 하나를 골라 촬영, 동의, 전달과 검토 완료까지의 이탈 지점을 기록한다.",
+      "source_urls": [
+        "https://hearomed.com/",
+        "https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html",
+        "https://mypediatricdoctor.com/care-plans",
+        "https://hearomed.com/privacy"
+      ]
+    },
+    {
+      "title": "AI 분신의 가격표에는 목소리보다 정산이 먼저 들어간다",
+      "hook": "목소리를 복제해도 결제와 권리 표시를 해결하지 못하면 개인의 시간이 상품이 되지 않는다.",
+      "core_claim": "PersonaBuild.ai는 판매자가 분당 또는 1회 가격을 정하고 운영사가 선불 결제, 특상법 표시, 매출 관리와 월별 지급을 맡는 구조를 공개했다.",
+      "primary_case": "PersonaBuild.ai의 사용량 기반 AI 분신 플랫폼",
+      "public_number": "음성 1분 30엔에서 500엔, 문자 1회 5엔에서 100엔, 판매 수수료 15%, 최소 지급액 5000엔",
+      "payer": "팬과 고객이 선불 포인트로 결제한다. 실제 유료 이용량과 재구매율, 회사 매출은 공개되지 않았다.",
+      "seven_day_action": "기존 고객 10명에게 비동기 문자 질문이나 짧은 피드백을 선판매하고 결제율, 환불 요청과 재구매 의사를 기록한다.",
+      "source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000001.000194384.html",
+        "https://personabuild.ai/downloads/personabuild-avatar-manual-20261109.pdf#page=4",
+        "https://glowlits.com/articles/personabuild-ai-voice-avatar/"
+      ]
+    },
+    {
+      "title": "30분 돌봄은 앱보다 복지기관 운영을 먼저 판다",
+      "hook": "30분짜리 도움을 팔려면 매칭 버튼보다 누가 돌보미를 검증하고 정산할지가 먼저 정해져야 한다.",
+      "core_claim": "잠깐돌봄은 짧은 생활지원 요청을 지역 복지기관의 돌보미 운영과 플랫폼 매칭으로 묶었지만 이용자 부담금과 지속 가능한 결제 구조는 아직 공개되지 않았다.",
+      "primary_case": "잠깐돌봄과 부산북구장애인종합복지관의 지역 돌봄 실증",
+      "public_number": "최소 30분에서 2시간, 공식 페이지의 1시간 내 매칭 성공률 94.4%와 고객 만족도 91%",
+      "payer": "부산 북구 지역사회서비스 투자사업과 협력기관의 지원 구조는 확인되지만 이용자 본인부담금과 반복 결제자는 확인되지 않았다.",
+      "seven_day_action": "복지기관 한 곳과 익명 요청 10건의 업무 범위, 검증 상태, 매칭 시간, 완료율과 재이용 의사를 기록한다.",
+      "source_urls": [
+        "https://care.bgogooma.com/",
+        "https://m.go.seoul.co.kr/news/plan/youngman_area_future/2026/05/15/20260515012003",
+        "https://www.kcpass.or.kr/fileDownload?fileDownType=C&fileId=1&paramMenuId=MENU002060501000000&titleId=0G9f4dajBS#page=174"
+      ]
+    }
+  ],
+  "variants": {
+    "blog": {
+      "title": "원격진료 기기는 진단보다 의사에게 보낼 증거에 가격을 붙인다",
+      "body_md": "AI 의료기기에서 가장 먼저 가격을 붙일 수 있는 것은 진단 버튼이 아닙니다. 부모가 집에서 찍은 이미지를 의사가 바로 보고 다음 행동을 정할 수 있게 만드는 연결 구간입니다. Hearo Medical의 최근 선주문은 이 순서를 보여줍니다.\n\nHearo는 부모가 손가락에 끼운 카메라와 안내 앱으로 아이의 귀 이미지를 촬영하고, 한 번의 공유로 의사에게 전달하는 제품입니다. 공식 사이트는 79달러 선주문가와 50초 안에 의사에게 보낼 수 있는 이미지를 안내합니다. 회사 발표는 첫 50대를 My Pediatric Doctor 가족에게 공급하고 12월 7일 배송을 시작한다고 했습니다. 하지만 12월 9일 공식 사이트에는 1월 15일까지 배송으로 표시되어 두 일정이 다릅니다. 실제 판매량과 배송 완료 수는 아직 확인할 수 없습니다.\n\n중요한 것은 Hearo가 진단을 상품의 전면에 내세우지 않는다는 점입니다. 공식 사이트는 이 제품이 진단 기기가 아니라고 명시하고, 원격진료 파트너가 이미지와 증상을 검토해 다음 단계를 결정한다고 설명합니다. 부모가 돈을 내는 첫 단위는 79달러 기기입니다. 진료비는 별도 서비스의 보험과 방문 또는 멤버십 구조로 처리되고, Hearo 기기가 보험으로 보장되는지와 반복 매출이 있는지는 공개되지 않았습니다.\n\n이 구조가 돈이 되는 이유는 불안을 없애겠다고 약속해서가 아닙니다. 진료 전까지 빠져 있던 증거를 가정에서 만들고, 전문가의 책임이 필요한 지점으로 넘기기 때문입니다. 고객은 AI 자체보다 기다림과 재촬영의 번거로움, 진료 전 정보 부족을 줄이는 과정에 비용을 낼 가능성이 있습니다. 다만 이미지가 실제 진료 결과를 개선했는지, 반품률과 재구매가 어떤지는 별도 검증이 필요합니다.\n\n비슷한 설계는 일본 PersonaBuild.ai에서도 보입니다. 이 플랫폼은 AI 목소리 생성만 제공하지 않고 음성 1분 30엔에서 500엔, 문자 1회 5엔에서 100엔의 가격 설정, 선불 포인트, 특상법 표시와 다음 달 정산을 한 흐름으로 묶습니다. 이때도 공개된 월 수익 15만8500엔은 실제 매출이 아니라 모델 계산입니다. 고객이 결제하고 운영사가 정산하는 구간을 만들어야 개인의 시간이 상품이 됩니다.\n\n작은 사업자가 적용할 방법은 두 가지입니다. 첫째, 고객이 전문가나 다음 담당자에게 넘기지 못해 일이 멈추는 증거 하나를 찾습니다. 사진, 기록, 승인 자료처럼 결과보다 앞에 있는 것을 고르고 전달 완료까지의 이탈을 잽니다. 둘째, 기능을 늘리기 전에 유료 단위를 작게 만듭니다. 7일 동안 촬영부터 검토 완료까지 걸린 시간, 재작업 횟수와 환불 요청을 기록하면 어떤 구간이 가격을 가질지 보입니다. AI가 무엇을 대신하는지보다 누가 다음 판단을 책임지는지를 먼저 적는 방식입니다.\n\n출처\n\n- [Hearo Medical 공식 사이트](https://hearomed.com/)\n- [QC Healthcare와 Hearo Medical 발표](https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html)\n- [My Pediatric Doctor 요금과 보험 안내](https://mypediatricdoctor.com/care-plans)\n- [PersonaBuild.ai 공식 발표](https://prtimes.jp/main/html/rd/p/000000001.000194384.html)\n- [Glowlits PersonaBuild.ai 해설](https://glowlits.com/articles/personabuild-ai-voice-avatar/)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    },
+    "threads": [
+      "원격진료 기기의 첫 결제는 진단보다 의사에게 보낼 증거에 붙습니다. Hearo는 부모가 아이의 귀 이미지를 집에서 촬영해 의사에게 넘기는 카메라를 79달러에 선주문으로 제시했습니다. 첫 50대와 배송 일정은 회사 발표와 현재 공식 사이트 표시가 달라 실제 판매 성과로 쓰지 않았습니다. 그래도 누가 돈을 내고 어떤 다음 행동을 사는지는 선명합니다.",
+      "PersonaBuild.ai는 음성 1분과 문자 1회 가격만 정하지 않습니다. 선불 포인트, 특상법 표시, 매출 관리와 다음 달 정산까지 묶습니다. 잠깐돌봄도 30분부터 2시간 단위 요청에 복지기관의 돌보미 운영을 붙입니다. 작은 사업은 AI 기능보다 고객이 다음 사람에게 넘겨야 하는 증거, 기록과 결제 단위를 먼저 정하면 됩니다.\n\n출처: [Hearo](https://hearomed.com/), [Hearo 발표](https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html), [PersonaBuild.ai](https://prtimes.jp/main/html/rd/p/000000001.000194384.html), [잠깐돌봄](https://care.bgogooma.com/)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    ],
+    "instagram": {
+      "caption": "오늘 확인한 세 사례의 공통점은 AI 기능을 크게 약속하기 전에 돈이 오가는 다음 단위를 먼저 만든다는 점입니다.\n\nHearo는 부모가 아이의 귀 이미지를 촬영해 의사에게 넘기는 기기를 79달러에 선주문으로 제시했습니다. 진단은 하지 않고, 의사가 볼 수 있는 이미지를 만드는 데 초점을 둡니다.\n\nPersonaBuild.ai는 음성 1분 30엔에서 500엔, 문자 1회 5엔에서 100엔의 가격을 판매자가 정하게 하고 결제, 특상법 표시와 정산을 함께 제공합니다. 공개 수익 예시는 실제 매출이 아닌 모델 계산입니다.\n\n잠깐돌봄은 30분부터 2시간의 생활지원에 지역 복지기관의 돌보미 운영을 붙였습니다. 공식 페이지의 매칭 성공률과 만족도는 사업자 공개 수치이고, 이용자 부담금은 확인되지 않았습니다.\n\n내 사업에서는 기능 목록보다 고객이 다음 담당자에게 넘겨야 하는 사진, 기록 또는 결제 단위를 먼저 정해보세요.\n\n출처: [Hearo](https://hearomed.com/), [Hearo 발표](https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html), [PersonaBuild.ai](https://prtimes.jp/main/html/rd/p/000000001.000194384.html), [잠깐돌봄](https://care.bgogooma.com/)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)",
+      "hashtags": "#비즈니스인사이트 #헬스케어비즈니스 #원격진료 #시니어비즈니스 #돌봄테크 #AI비즈니스 #창업아이디어 #수익화",
+      "cards": [
+        "AI의 첫 결제는 기능보다 다음 행동에 붙습니다",
+        "Hearo는 부모가 아이의 귀 이미지를 집에서 촬영해 의사에게 공유합니다",
+        "79달러 선주문, 첫 50대 전용 공급. 실제 판매량과 임상 성과는 아직 공개되지 않았습니다",
+        "PersonaBuild.ai는 음성 1분과 문자 1회 가격에 결제, 권리 표시와 정산을 붙입니다",
+        "잠깐돌봄은 30분부터 2시간의 요청에 복지기관 운영과 매칭을 연결합니다",
+        "작은 사업은 AI 기능보다 다음 담당자에게 넘길 증거, 기록과 결제 단위를 먼저 정합니다"
+      ]
+    },
+    "youtube": {
+      "title": "원격진료 기기는 진단보다 다음 행동에 가격을 붙인다",
+      "hook": "79달러 귀 카메라가 파는 것은 진단이 아닙니다. 의사가 다음 판단을 할 수 있는 이미지입니다.",
+      "script": "AI 헬스케어 제품을 만들 때 보통 진단 기능부터 생각합니다. 그런데 Hearo Medical의 첫 가격표는 다른 곳에 붙었습니다.\n\nHearo는 부모가 손가락에 끼운 카메라와 안내 앱으로 아이의 귀 이미지를 촬영하고, 그 이미지를 원격진료 의사에게 공유합니다. 공식 사이트의 선주문가는 79달러이고, 50초 안에 의사에게 보낼 수 있는 이미지를 안내합니다. 회사 발표는 첫 50대를 My Pediatric Doctor 가족에게 공급한다고 했습니다. 다만 회사 발표의 12월 7일 배송 예정과 현재 공식 사이트의 1월 15일까지 배송 표시는 다르므로 실제 판매 성과로 쓰면 안 됩니다.\n\nHearo는 진단 기기가 아니라고 명시합니다. 부모가 기기값을 내고, 의사는 이미지와 증상을 검토해 다음 진료 단계를 정합니다. 돈이 되는 지점은 AI가 의사를 대신하는 데 있지 않고, 진료 전까지 비어 있던 증거를 채우는 데 있습니다.\n\n일본 PersonaBuild.ai도 같은 구조를 다른 방식으로 보여줍니다. 음성 1분과 문자 1회의 가격을 정하게 하고 선불 결제, 특상법 표시와 다음 달 정산을 묶습니다. 30분부터 2시간의 생활지원을 연결하는 잠깐돌봄은 복지기관이 돌보미 운영을 맡습니다.\n\n작은 사업자라면 기능을 더하기 전에 고객이 다음 사람에게 넘겨야 하는 사진, 기록 또는 결제 단위 하나를 고르세요. 7일 동안 전달 완료율과 재작업 횟수를 재면 첫 가격표가 어디에 붙을지 보입니다.\n\n출처는 설명란에 남깁니다. [Hearo](https://hearomed.com/), [Hearo 발표](https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html), [PersonaBuild.ai](https://prtimes.jp/main/html/rd/p/000000001.000194384.html), [잠깐돌봄](https://care.bgogooma.com/)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    }
+  },
+  "sources_used": [
+    {
+      "name": "Hearo Medical 공식 사이트",
+      "url": "https://hearomed.com/"
+    },
+    {
+      "name": "QC Healthcare와 Hearo Medical 발표",
+      "url": "https://www.prnewswire.com/news-releases/qc-healthcare-and-hearo-medical-partner-to-close-the-loop-on-at-home-ear-care-302955058.html"
+    },
+    {
+      "name": "My Pediatric Doctor 요금과 보험 안내",
+      "url": "https://mypediatricdoctor.com/care-plans"
+    },
+    {
+      "name": "Hearo Medical 개인정보처리방침",
+      "url": "https://hearomed.com/privacy"
+    },
+    {
+      "name": "PersonaBuild.ai 공식 발표",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000194384.html"
+    },
+    {
+      "name": "PersonaBuild.ai 제작 매뉴얼",
+      "url": "https://personabuild.ai/downloads/personabuild-avatar-manual-20261109.pdf#page=4"
+    },
+    {
+      "name": "Glowlits PersonaBuild.ai 해설",
+      "url": "https://glowlits.com/articles/personabuild-ai-voice-avatar/"
+    },
+    {
+      "name": "잠깐돌봄 공식 서비스",
+      "url": "https://care.bgogooma.com/"
+    },
+    {
+      "name": "서울신문 잠깐돌봄 보도",
+      "url": "https://m.go.seoul.co.kr/news/plan/youngman_area_future/2026/05/15/20260515012003"
+    },
+    {
+      "name": "한국사회보장정보원 사례 자료",
+      "url": "https://www.kcpass.or.kr/fileDownload?fileDownType=C&fileId=1&paramMenuId=MENU002060501000000&titleId=0G9f4dajBS#page=174"
+    }
+  ],
+  "disclaimer": "⚠️ 본 콘텐츠는 공개된 자료를 요약, 재구성한 정보 제공용이며, 특정 수익, 투자를 보장하지 않습니다. 인용된 사례, 수치는 각 출처의 주장이며, 실행과 판단의 책임은 본인에게 있습니다."
+}
