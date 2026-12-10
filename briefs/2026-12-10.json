@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-10",
+  "generated_at_kst": "2026-12-10T12:03:58+09:00",
+  "mode": "new",
+  "headline": "B2B AI 가격표가 직원 수에서 회사의 업무량으로 옮겨간다",
+  "insights": [
+    {
+      "title": "네이버웍스 AI 스튜디오는 오늘부터 사람 수 대신 회사 단위로 과금한다",
+      "summary": "네이버웍스는 2026년 12월 10일부터 AI 스튜디오 요금제를 구성원 1인당 과금에서 회사 도메인 단위 월 정액으로 바꾼다고 공지했다. 새 플랜은 Team 월 118,000원, Business 월 478,000원, Business Plus 월 1,200,000원이며 부가세 별도다. 플랜별 토큰과 저장 공간은 정해져 있지만 구성원 수와 관계없이 회사 기준으로 적용된다. 실제 고객 전환율이나 사용량은 공개되지 않았다.",
+      "takeaway": "팀이 커질수록 자동으로 비싸지는 가격보다 회사가 쓸 업무량과 상한을 함께 설계한다.",
+      "source_type": "media",
+      "source_name": "네이버웍스 공식 공지",
+      "source_url": "https://naver.worksmobile.com/notice/98718/"
+    },
+    {
+      "title": "Google Gemini Enterprise는 좌석과 사용량을 함께 판다",
+      "summary": "Google은 12월 9일 Gemini agent를 모든 규모의 조직에 확대하고 Gmail, Drive, Sheets와 외부 업무 도구를 잇는 다단계 작업을 소개했다. 공식 문서상 Standard와 Plus는 사용자 라이선스이고 Pay-as-you-go는 좌석료 없이 사용량만 청구한다. 구독형 쿼터는 플랜 안에서 공유되며 관리자는 지출 상한과 초과 사용을 설정할 수 있다. 도입 성과는 제품 구조와 분리해 확인해야 한다.",
+      "takeaway": "반복 업무를 자동화할 때 고정 이용료와 변동 작업량을 분리해 고객의 예산 불안을 줄인다.",
+      "source_type": "media",
+      "source_name": "Google Cloud 공식 문서",
+      "source_url": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise"
+    },
+    {
+      "title": "오쿼실리아는 개호 AI를 직원 수가 아닌 시설 운영비로 제시한다",
+      "summary": "일본 오쿼실리아는 2026년 12월 10일 개호 시설과 방문 개호 사업자를 위한 스킬AUX 개호를 정식 제공한다고 발표했다. 월 기본료는 1시설당 40,000엔, 초기 비용은 0엔이며 직원과 이용자 등록은 무제한이다. 월간 시프트와 케어플랜 초안을 전용 인프라에서 만드는 구조다. 가격과 기능은 회사 발표로 확인됐지만 유료 고객 수와 효율 개선 수치는 공개되지 않았다.",
+      "takeaway": "현장형 AI는 좌석을 많이 파는 대신 한 시설의 반복 업무와 보안 경계를 묶어 판다.",
+      "source_type": "media",
+      "source_name": "오쿼실리아 공식 보도자료",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000007.000163563.html"
+    }
+  ],
+  "trends": [
+    {
+      "theme": "AI 업무 도구의 과금 기준이 좌석에서 공유 용량과 사용량으로 분화한다",
+      "summary": "네이버웍스는 회사 도메인 정액과 토큰 한도를, Google은 사용자 라이선스와 좌석료 없는 사용량제를 병행한다. 안정적인 접근 권한과 실제 작업량을 서로 다른 가격 단위로 나누는 설계다.",
+      "why_now": "네이버웍스의 새 플랜은 12월 10일부터 적용되고 Google의 Gemini agent는 12월 9일 전 세계 조직으로 확대됐다. 두 발표만으로 시장 전체의 전환을 확정할 수는 없지만 B2B AI 구매 단위가 다시 설계되고 있음을 보여준다.",
+      "source_url": "https://naver.worksmobile.com/notice/98718/"
+    },
+    {
+      "theme": "현장형 AI는 기능보다 데이터 경계와 도입 단위를 먼저 판다",
+      "summary": "오쿼실리아는 개호 업무를 자동화하면서 시설별 전용 인프라와 도입 지원을 함께 제시했다. 후생노동성도 케어플랜 데이터 연계와 기술 도입 정착 자료를 별도로 제공한다. 기능만으로는 민감 정보가 있는 현장에 들어가기 어렵다는 뜻이다.",
+      "why_now": "12월 10일 정식 출시된 상품이 IT 전담자 없는 시설을 주요 문제로 잡았고, 정부 자료도 데이터 연계와 도입 개선 절차를 강조한다. 회사의 실제 도입 수와 성과는 아직 공개되지 않았다.",
+      "source_url": "https://www.mhlw.go.jp/stf/kaigo-ict.html"
+    },
+    {
+      "theme": "AI 구매자는 답변보다 승인 가능한 반복 업무를 평가한다",
+      "summary": "Google 문서는 AI가 작업을 계획하고 권한 안에서 실행한 뒤 사용자의 승인과 중단을 받는 흐름을 설명한다. 오쿼실리아도 자동 확정이 아니라 시프트와 케어플랜 초안을 만들어 검토 시간을 줄이는 구조를 제시한다.",
+      "why_now": "최근 기업용 AI 출시가 단순 채팅보다 시스템 연결, 권한 관리와 검토 가능한 결과물을 함께 내놓는 방향으로 이동했다. 효율 개선은 회사 발표만으로 확정하지 않는다.",
+      "source_url": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise"
+    }
+  ],
+  "cases": [
+    {
+      "who": "네이버웍스 AI 스튜디오, 한국",
+      "what": "회사 도메인 단위 AI 업무 구독",
+      "how": "구성원 1인당 과금하던 요금제를 종료하고 Team, Business, Business Plus 세 플랜을 회사 단위 월 정액으로 제시한다. 기본 토큰과 공용 저장 공간을 플랜별로 묶고 추가 토큰은 별도 구매하게 한다.",
+      "numbers": "기존 요금은 연간 계약 기준 1인당 월 9,000원, 월간 계약 기준 1인당 월 11,000원이었다. 새 월간 계약은 Team 118,000원, Business 478,000원, Business Plus 1,200,000원이며 부가세 별도다. 새 플랜의 구성원 수는 무제한이지만 실제 이용량과 고객 수는 공개되지 않았다.",
+      "source_url": "https://naver.worksmobile.com/notice/98718/"
+    },
+    {
+      "who": "Google Gemini Enterprise, 미국과 글로벌",
+      "what": "기존 업무 도구를 연결해 다단계 작업을 실행하는 기업용 AI agent",
+      "how": "Gmail, Drive, Sheets와 외부 연결 도구 안에서 작업을 계획하고 권한에 맞춰 실행한다. Standard와 Plus는 사용자 라이선스, Pay-as-you-go는 좌석료 없는 사용량 청구이며 관리자는 공유 쿼터와 지출 상한을 설정할 수 있다.",
+      "numbers": "Google은 2026년 12월 9일 모든 규모의 조직으로 글로벌 확대를 발표했다. 공식 문서에는 Standard와 Plus의 사용자 라이선스, Pay-as-you-go의 좌석료 없음, 구독형 쿼터 공유와 지출 상한이 명시돼 있다. 구체적인 도입 고객 성과는 회사 발표와 독립 확인을 구분해야 한다.",
+      "source_url": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise"
+    },
+    {
+      "who": "오쿼실리아 스킬AUX 개호, 일본",
+      "what": "개호 시설과 방문 개호 사업자를 위한 시프트와 케어플랜 초안 생성 SaaS",
+      "how": "시설별 전용 인프라에 직원 조건, 이용자 정보와 시설 규칙을 넣어 월간 시프트와 방문 일정, 케어플랜 초안을 만든다. IT 전담자가 없는 조직을 위해 도입 지원과 Excel 출력도 제공한다고 회사가 설명한다.",
+      "numbers": "2026년 12월 10일 정식 제공, 초기 비용 0엔, 월 기본료 1시설당 40,000엔, 직원과 이용자 등록 무제한이다. 유료 고객 수, 갱신률과 시간 절감은 공개되지 않았다.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000007.000163563.html"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Gemini Enterprise 요금 문서",
+      "use": "사용자 라이선스와 좌석료 없는 사용량제, 플랜별 공유 쿼터와 지출 상한을 비교할 때 참고한다.",
+      "source_url": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise"
+    },
+    {
+      "name": "네이버웍스 AI 스튜디오 플랜 공지",
+      "use": "회사 단위 정액, 기본 토큰, 공용 저장 공간과 추가 토큰 가격을 확인할 때 참고한다.",
+      "source_url": "https://naver.worksmobile.com/notice/98718/"
+    },
+    {
+      "name": "후생노동성 개호 기술 이용 촉진 페이지",
+      "use": "케어플랜 데이터 연계, 개호 기술 도입과 정착 지원 자료를 확인할 때 참고한다.",
+      "source_url": "https://www.mhlw.go.jp/stf/kaigo-ict.html"
+    }
+  ],
+  "quote": {
+    "text": "구성원 수와 관계없이 회사 기준으로 적용됩니다",
+    "author": "네이버웍스 AI 스튜디오 안내",
+    "source_url": "https://naver.worksmobile.com/notice/98718/"
+  },
+  "newsletter": {
+    "title": "AI 구독 가격표는 왜 직원 수를 떠나고 있을까",
+    "body_md": "오늘의 핵심은 AI 기능이 아니라 과금 단위의 변화다. 네이버웍스 AI 스튜디오는 12월 10일부터 1인당 요금을 없애고 회사 도메인 단위로 Team 월 11만8천원, Business 월 47만8천원, Business Plus 월 120만원을 받는다. Google Gemini Enterprise는 Standard와 Plus를 사용자 라이선스로 두면서 Pay-as-you-go에는 좌석료를 붙이지 않는다. 일본 오쿼실리아의 스킬AUX 개호도 초기 비용 없이 1시설 월 4만엔, 직원과 이용자 등록 무제한으로 시프트와 케어플랜 초안을 판다. 세 사례 모두 누가 실제로 돈을 내는지와 업무량 상한을 가격표에 넣는다. 작은 사업자는 7일 동안 반복 업무 하나의 작업량, 수정 횟수와 사람 검수 시간을 기록한 뒤 좌석제, 회사 정액, 사용량제 중 무엇이 맞는지 비교해볼 수 있다. 공개된 고객 수와 효율 개선은 아직 확인되지 않아 회사 발표 범위를 넘겨 쓰지 않는다."
+  },
+  "newsletter_candidates": [
+    {
+      "title": "직원이 늘어도 가격이 그대로인 AI 구독은 무엇을 팔고 있을까",
+      "hook": "AI 구독의 가격표가 직원 수에서 회사 단위로 바뀌고 있다.",
+      "core_claim": "공유 업무를 파는 B2B AI는 사용자 수보다 회사가 쓸 용량과 지출 상한을 가격에 넣기 시작했다.",
+      "primary_case": "네이버웍스 AI 스튜디오가 1인당 요금에서 도메인 월 정액으로 전환한 사례",
+      "public_number": "새 월간 계약은 Team 118,000원, Business 478,000원, Business Plus 1,200,000원이며 부가세 별도",
+      "payer": "회사 도메인의 관리자와 조직 예산",
+      "seven_day_action": "반복 업무 하나의 주간 실행 횟수와 팀 인원을 기록하고 회사 정액과 사용자 요금을 나란히 계산한다.",
+      "source_urls": [
+        "https://naver.worksmobile.com/notice/98718/",
+        "https://docs.cloud.google.com/gemini-enterprise/client/enterprise"
+      ]
+    },
+    {
+      "title": "AI 에이전트의 첫 고객은 모델보다 지출 상한을 산다",
+      "hook": "기업은 AI가 똑똑한지만큼 비용이 어디서 멈추는지를 먼저 본다.",
+      "core_claim": "다단계 작업을 파는 AI는 고정 라이선스와 변동 사용량을 나누고, 관리자가 쓸 수 있는 범위를 통제하게 해야 구매가 쉬워진다.",
+      "primary_case": "Google Gemini Enterprise의 사용자 플랜, Pay-as-you-go와 공유 쿼터",
+      "public_number": "Standard와 Plus는 사용자 라이선스, Pay-as-you-go는 좌석료 없이 사용량 기준이며 구독형 쿼터는 플랜 안에서 공유",
+      "payer": "기업의 클라우드 예산과 관리자",
+      "seven_day_action": "자동화하려는 업무의 고정 작업과 변동 작업을 나눠 각각 월 정액과 사용량 상한을 적는다.",
+      "source_urls": [
+        "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "https://docs.cloud.google.com/gemini-enterprise/client/enterprise"
+      ]
+    },
+    {
+      "title": "시니어 현장 AI는 직원 수가 아니라 시설 운영비로 시작한다",
+      "hook": "개호 현장의 첫 AI 요금표가 좌석이 아니라 시설 한 곳에 붙었다.",
+      "core_claim": "민감 정보와 복잡한 규칙이 있는 현장에서는 기능 목록보다 전용 데이터 경계, 도입 지원과 시설 단위 가격을 함께 팔아야 한다.",
+      "primary_case": "오쿼실리아 스킬AUX 개호의 시설 단위 월 정액",
+      "public_number": "초기 비용 0엔, 월 40,000엔, 직원과 이용자 등록 무제한",
+      "payer": "개호 시설, 방문 개호 사업자와 거택 개호 지원 사업소",
+      "seven_day_action": "한 시설의 시프트나 기록 업무를 골라 개인정보를 넣지 않고 처리 단계, 검토 시간과 책임자를 먼저 그린다.",
+      "source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000007.000163563.html",
+        "https://auxilium-inc.co.jp/skill-aux-care/",
+        "https://www.mhlw.go.jp/stf/kaigo-ict.html"
+      ]
+    }
+  ],
+  "variants": {
+    "blog": {
+      "title": "AI 서비스 가격표가 직원 수에서 회사의 업무량으로 움직인다",
+      "body_md": "# AI 서비스 가격표가 직원 수에서 회사의 업무량으로 움직인다\\n\\n![Google Cloud가 공개한 Gemini agent 연결 파트너 로고 모음](assets/daily-cover-logo.png)\\n\\nAI 서비스의 첫 가격표가 바뀌고 있습니다. 예전에는 사람 한 명을 추가할 때마다 요금이 붙는 방식이 익숙했습니다. 그런데 오늘 네이버웍스 AI 스튜디오의 공지를 보면 회사가 사는 것은 계정 수가 아니라 조직 전체가 쓸 수 있는 업무량에 가깝습니다.\\n\\n네이버웍스는 12월 10일부터 AI 스튜디오를 구성원 1인당 과금에서 회사 도메인 단위 월 정액으로 바꿨습니다. 새 월간 계약은 Team 11만8천원, Business 47만8천원, Business Plus 120만원이고 부가세는 별도입니다. 플랜마다 1,050만 토큰, 5,000만 토큰, 1억5,000만 토큰을 주고 공용 저장 공간도 10GB, 30GB, 50GB로 나눕니다. 구성원 수가 늘어도 가격은 바로 늘지 않는 대신 회사가 쓸 용량의 경계가 생깁니다. 실제 고객 전환율과 사용량은 공개되지 않았습니다.\\n\\nGoogle의 방식은 조금 다릅니다. 12월 9일 전 세계 조직으로 확대된 Gemini Enterprise는 Standard와 Plus에 사용자 라이선스를 두면서 Pay-as-you-go에는 좌석료를 붙이지 않습니다. 공식 문서는 구독형 쿼터를 플랜 안에서 공유하고 관리자가 지출 상한과 초과 사용을 설정할 수 있다고 설명합니다. 고정비로 접근 권한을 사고, 변동비로 실제 작업량을 처리하는 구조입니다.\\n\\n일본 오쿼실리아의 스킬AUX 개호는 이 흐름을 현장 업무에 맞춥니다. 12월 10일 정식 제공을 시작한 이 서비스는 초기 비용 없이 1시설당 월 4만엔을 받고 직원과 이용자 등록을 제한하지 않습니다. 회사는 시설별 전용 인프라에서 시프트와 케어플랜 초안을 만든다고 발표했습니다. 유료 고객 수와 효율 개선은 공개되지 않았으므로 가격표와 기능만 회사 발표로 기록해야 합니다.\\n\\n왜 돈이 될까요. 조직용 소프트웨어의 고객은 개인이 아니라 예산을 책임지는 관리자입니다. 관리자는 계정을 몇 개 만들었는지보다 이번 달 자동화할 업무가 얼마나 되는지, 비용이 어디서 멈추는지, 사람이 어느 단계에서 승인하는지를 봅니다. 따라서 판매자는 좌석을 싸게 보이는 방식보다 업무량, 저장 공간, 토큰, 시설 단위와 지출 상한을 함께 설계해야 합니다.\\n\\n작은 사업자라면 두 가지부터 해볼 수 있습니다. 첫째, 누가 결제자인지부터 정하고 사람 수, 회사, 지점, 사용량 중 어느 단위가 가장 자연스러운지 비교합니다. 둘째, 반복 업무 하나를 7일 동안 기록합니다. 실행 횟수, 수정 횟수, 사람 검수 시간과 실패 비용을 적으면 고객이 고정 요금과 사용량 요금 중 무엇을 받아들일지 보입니다. 기능을 더 만드는 일보다 가격 단위와 책임 경계를 먼저 정하는 편이 빠른 검증이 됩니다.\\n\\n출처\\n\\n- [네이버웍스 AI 스튜디오 플랜 개편](https://naver.worksmobile.com/notice/98718/)\\n- [Google Cloud Gemini agent 확대](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)\\n- [Gemini Enterprise 요금 문서](https://docs.cloud.google.com/gemini-enterprise/client/enterprise)\\n- [오쿼실리아 스킬AUX 개호 발표](https://prtimes.jp/main/html/rd/p/000000007.000163563.html)\\n- [후생노동성 개호 기술 이용 촉진](https://www.mhlw.go.jp/stf/kaigo-ict.html)\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    },
+    "threads": [
+      "AI 구독의 가격표가 직원 수에서 회사의 업무량으로 옮겨가고 있습니다. 네이버웍스 AI 스튜디오는 12월 10일부터 1인당 요금을 끝내고 도메인 월 정액으로 바꿨습니다. 새 월간 요금은 Team 11만8천원, Business 47만8천원, Business Plus 120만원입니다. 부가세는 별도이고, 플랜마다 토큰과 저장 공간의 상한이 있습니다. 가격이 싸졌다는 얘기가 아니라 누가 예산을 책임지는지가 바뀐 겁니다.",
+      "Google Gemini Enterprise는 Standard와 Plus에 사용자 라이선스를 두면서 Pay-as-you-go에는 좌석료를 붙이지 않습니다. 구독형 쿼터는 플랜 안에서 공유하고 관리자는 지출 상한과 초과 사용을 정할 수 있습니다. 고정비로 접근 권한을 사고 변동비로 실제 업무량을 처리하는 방식입니다. 작은 사업도 사람 수, 회사 정액, 사용량 중 어떤 단위가 고객의 불안을 가장 줄이는지 먼저 비교해야 합니다.",
+      "일본 오쿼실리아의 스킬AUX 개호는 초기 비용 0엔, 1시설 월 4만엔, 직원과 이용자 등록 무제한으로 시프트와 케어플랜 초안을 팝니다. 회사 발표상 전용 인프라와 도입 지원도 포함합니다. 유료 고객 수와 효율 개선은 공개되지 않았습니다. 7일 동안 반복 업무 하나의 실행 횟수, 수정 횟수와 사람 검수 시간을 기록하면 첫 가격표가 어디에 붙을지 보입니다.\\n\\n출처: [네이버웍스](https://naver.worksmobile.com/notice/98718/), [Google Cloud](https://docs.cloud.google.com/gemini-enterprise/client/enterprise), [오쿼실리아](https://prtimes.jp/main/html/rd/p/000000007.000163563.html)\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    ],
+    "instagram": {
+      "caption": "AI 서비스의 가격표가 바뀌고 있습니다.\\n\\n네이버웍스 AI 스튜디오는 12월 10일부터 구성원 1인당 과금을 끝내고 회사 도메인 월 정액으로 전환했습니다. Team 월 11만8천원, Business 월 47만8천원, Business Plus 월 120만원이며 부가세는 별도입니다.\\n\\nGoogle Gemini Enterprise는 사용자 라이선스와 좌석료 없는 사용량제를 함께 둡니다. 일본 오쿼실리아는 개호 AI를 1시설 월 4만엔, 직원과 이용자 등록 무제한으로 제시했습니다. 세 사례가 보여주는 것은 기능보다 누가 결제하고 업무량을 어디까지 허용할지 가격표에 적는 방식입니다.\\n\\n작은 사업자는 반복 업무 하나를 골라 7일 동안 실행 횟수, 수정 횟수와 사람 검수 시간을 기록해보세요.\\n\\n출처: [네이버웍스](https://naver.worksmobile.com/notice/98718/), [Google Gemini Enterprise](https://docs.cloud.google.com/gemini-enterprise/client/enterprise), [오쿼실리아](https://prtimes.jp/main/html/rd/p/000000007.000163563.html)\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)",
+      "hashtags": "#비즈니스인사이트 #AI비즈니스 #B2B비즈니스 #구독모델 #헬스케어비즈니스 #시니어비즈니스 #창업아이디어 #수익화",
+      "cards": [
+        "AI 구독의 기준이 바뀐다\\n직원 수보다 회사의 업무량",
+        "네이버웍스 AI 스튜디오\\n12월 10일부터 도메인 월 정액\\nTeam 11만8천원, Business 47만8천원, Business Plus 120만원",
+        "토큰과 저장 공간으로 한도 설정\\nTeam 1,050만 토큰\\nBusiness 5,000만 토큰\\nBusiness Plus 1억5,000만 토큰",
+        "Google Gemini Enterprise\\nStandard와 Plus는 사용자 라이선스\\nPay-as-you-go는 좌석료 없이 사용량 기준",
+        "오쿼실리아 스킬AUX 개호\\n초기 비용 0엔\\n1시설 월 4만엔\\n직원과 이용자 등록 무제한",
+        "작은 사업자 적용법\\n사람 수, 회사 정액, 사용량 중 결제 단위를 고르고\\n실행 횟수와 사람 검수 시간을 7일 기록합니다"
+      ]
+    },
+    "youtube": {
+      "title": "AI 구독 가격표가 직원 수에서 회사의 업무량으로 바뀌는 이유",
+      "hook": "직원 한 명이 늘 때마다 요금이 오르는 AI 구독이 당연하지 않게 됐습니다. 오늘은 회사가 사람 수 대신 업무량과 지출 상한을 파는 사례를 보겠습니다.",
+      "script": "직원 한 명이 늘 때마다 요금이 오르는 AI 구독이 당연하지 않게 됐습니다.\\n\\n네이버웍스 AI 스튜디오는 2026년 12월 10일부터 구성원 1인당 과금에서 회사 도메인 단위 월 정액으로 바꿨습니다. 새 월간 계약은 Team 11만8천원, Business 47만8천원, Business Plus 120만원입니다. 모두 부가세 별도입니다. 구성원 수와 관계없이 회사 기준으로 적용하고, 대신 플랜마다 토큰과 저장 공간을 나눕니다. Team은 1,050만 토큰, Business는 5,000만 토큰, Business Plus는 1억5,000만 토큰입니다.\\n\\nGoogle Gemini Enterprise는 다른 조합을 보여줍니다. Standard와 Plus는 사용자 라이선스지만 Pay-as-you-go는 좌석료 없이 사용량만 청구합니다. 구독형 쿼터는 플랜 안에서 공유하고 관리자는 지출 상한과 초과 사용을 설정할 수 있습니다. AI를 많이 쓰는 팀과 일정하게 쓰는 팀의 예산 구조를 나눠 파는 겁니다.\\n\\n일본 오쿼실리아의 스킬AUX 개호는 시설 단위 모델입니다. 12월 10일 정식 제공을 시작했고 초기 비용은 0엔, 월 기본료는 1시설당 4만엔입니다. 직원과 이용자 등록은 무제한입니다. 회사는 시설별 전용 인프라에서 시프트와 케어플랜 초안을 만들고 IT 전담자가 없어도 도입할 수 있게 지원한다고 발표했습니다. 다만 유료 고객 수와 업무 시간 절감은 공개되지 않았습니다.\\n\\n세 사례의 공통점은 AI 기능을 많이 파는 데 있지 않습니다. 누가 결제하는지, 어떤 업무량까지 포함하는지, 비용이 어디서 멈추는지를 가격표에 적는 데 있습니다. 작은 사업자라면 7일 동안 반복 업무 하나의 실행 횟수, 수정 횟수와 사람 검수 시간을 기록해보세요. 그 숫자가 사람 수 요금이 맞는지, 회사 정액이 맞는지, 사용량 요금이 맞는지 알려줍니다.\\n\\n출처는 설명란에 남깁니다. [네이버웍스](https://naver.worksmobile.com/notice/98718/), [Google Gemini Enterprise](https://docs.cloud.google.com/gemini-enterprise/client/enterprise), [오쿼실리아](https://prtimes.jp/main/html/rd/p/000000007.000163563.html)\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    }
+  },
+  "sources_used": [
+    {
+      "name": "네이버웍스 AI 스튜디오 플랜 개편 공지",
+      "url": "https://naver.worksmobile.com/notice/98718/"
+    },
+    {
+      "name": "Google Gemini agent 글로벌 확대",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+      "name": "Google Cloud Gemini agent 글로벌 확대",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    },
+    {
+      "name": "Gemini Enterprise 공식 요금 문서",
+      "url": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise"
+    },
+    {
+      "name": "오쿼실리아 스킬AUX 개호 공식 보도자료",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000163563.html"
+    },
+    {
+      "name": "오쿼실리아 스킬AUX 개호 서비스 페이지",
+      "url": "https://auxilium-inc.co.jp/skill-aux-care/"
+    },
+    {
+      "name": "후생노동성 개호 기술 이용 촉진",
+      "url": "https://www.mhlw.go.jp/stf/kaigo-ict.html"
+    },
+    {
+      "name": "Google Cloud 공식 대표 이미지",
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini_agent_partners.max-1000x1000.png"
+    }
+  ],
+  "disclaimer": "⚠️ 본 콘텐츠는 공개된 자료를 요약, 재구성한 정보 제공용이며, 특정 수익, 투자를 보장하지 않습니다. 인용된 사례와 수치는 각 출처의 주장이며, 실행과 판단의 책임은 본인에게 있습니다."
+}
