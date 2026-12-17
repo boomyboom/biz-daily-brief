@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-17",
+  "generated_at_kst": "2026-12-17T12:05:28+09:00",
+  "mode": "new",
+  "headline": "의료 AI는 모델보다 기록 책임자에게 먼저 팔린다",
+  "insights": [
+    {
+      "title": "복지 AI의 첫 고객은 현장 직원이 아니라 본부다",
+      "summary": "파파게노는 AHC그룹의 전국 135개 복지 및 개호 사업소와 본부에 AI지원さん을 전면 도입할 계획을 2026년 12월 16일 발표했다. 2027년 1월 본부 선행 운영과 전체 교육을 거쳐 2월부터 전 사업소 본격 사용을 예정한다. 1시간 회의에 약 30분 걸리던 회의록 작성과 법정위원회, 교육 기록을 한 화면에서 관리하는 구조다. 실제 도입 후 시간 단축 결과는 아직 공개되지 않았다.",
+      "takeaway": "AI를 팔 때 기능보다 기록을 최종 승인하고 누락 책임을 지는 조직부터 정하라.",
+      "source_type": "media",
+      "source_name": "파파게노 공식 발표",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000051.000098762.html"
+    },
+    {
+      "title": "병원은 진단 AI보다 여러 시스템을 묶는 운영 기반에 5년 계약을 건다",
+      "summary": "어반데이터랩은 서울성모병원과 2026년 9월 1일부터 2031년 8월 31일까지 5년간 MeDIAuto IMS를 공급하는 계약을 맺었다. 계약 전 2025년 12월부터 2026년 8월까지 약 8개월의 실증이 있었고, 플랫폼은 여러 제조사 스캐너의 병리 이미지를 병원 EMR과 검사정보 시스템에 연결한다. 5년 유지보수와 서비스 수준 지원이 포함된다는 회사 발표다. 계약금액과 사용량은 공개되지 않았다.",
+      "takeaway": "새 모델의 정확도보다 기존 시스템과 연결되고 오류 때 누가 대응하는지를 계약서에 먼저 적어라.",
+      "source_type": "media",
+      "source_name": "Medicus 공식 발표",
+      "source_url": "https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html"
+    },
+    {
+      "title": "재가의료 AI는 사용자 수가 아니라 환자 수로 기업 요금을 키운다",
+      "summary": "Amesite의 NurseMagic Enterprise는 1,000명 환자 규모까지 월 1,099달러, 초과분은 환자 1명당 월 1달러를 추가하는 12개월 계약 구조를 회사가 발표했다. 2026 회계연도 매출은 SEC 10-K에서 364,777달러, 전년 110,459달러로 확인되지만 순손실은 3,095,838달러였다. 이 가격은 회사 발표이고 85퍼센트 매출총이익률은 회사 추정치다.",
+      "takeaway": "기관용 AI는 기능 수가 아니라 고객이 관리하는 업무량과 책임 범위에 맞춰 과금 단위를 설계하라.",
+      "source_type": "media",
+      "source_name": "Amesite 공식 IR와 SEC 공시",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1807166/000121390026102676/ea0303992-10k_amesite.htm"
+    }
+  ],
+  "trends": [
+    {
+      "theme": "의료 복지 AI의 구매 단위가 모델 좌석에서 기록 책임과 운영 범위로 이동",
+      "summary": "복지 본부는 여러 사업소의 회의와 법정위원회 기록을 관리하고, 병원은 병리 이미지와 EMR을 연결하며, 재가의료기관은 환자 수에 맞춰 기록 도구 비용을 낸다. 공통점은 AI 기능보다 반복 업무와 최종 승인 책임이 계약 단위가 된다는 점이다.",
+      "why_now": "12월 16일 복지 사업소 전면 도입 계획과 서울성모병원 5년 계약이 연이어 공개됐고, Amesite도 12월 9일 환자 수 기반 기업 요금을 재확인했다.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000051.000098762.html"
+    },
+    {
+      "theme": "기존 시스템을 버리지 않는 연동형 도입",
+      "summary": "MeDIAuto IMS는 여러 제조사의 병리 스캐너와 병원 EMR, 검사정보 시스템을 연결하고, NurseMagic은 기관이 이미 사용하는 EMR 안에 기록 초안을 넣는 방식으로 제시된다. 도입 장벽을 낮추는 대신 연동과 유지보수 책임이 판매 범위에 들어온다.",
+      "why_now": "의료기관은 새 AI를 따로 시험하는 것보다 기존 기록 흐름을 유지하면서 책임과 승인 절차를 통제할 필요가 커졌다.",
+      "source_url": "https://new.urbandatalab.co.kr/solution/mediauto"
+    },
+    {
+      "theme": "민감정보 처리가 기능표가 아니라 영업 조건이 된다",
+      "summary": "파파게노는 국내 정보 처리 모드에서 AI 추론과 음성 전사를 일본 국내에 한정하고, 장애가 나도 해외 서비스로 자동 전환하지 않는다고 안내한다. 민감한 복지 기록을 다루는 고객에게 데이터 경계와 실패 시 정지 방식이 구매 판단의 일부가 된다.",
+      "why_now": "복지와 의료 현장의 기록에는 병력, 장애 특성, 가족 환경 같은 민감정보가 들어가므로 자동화보다 데이터 이동 경로를 먼저 설명해야 한다.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000050.000098762.html"
+    }
+  ],
+  "cases": [
+    {
+      "who": "파파게노와 AHC그룹, 일본",
+      "what": "복지와 개호 사업소의 회의, 법정위원회, 교육과 훈련 기록을 AI로 초안 작성하고 본부에서 진행 상황을 관리하는 운영 서비스",
+      "how": "AHC그룹 135개 사업소와 본부에 2027년 1월 선행 운영과 교육을 거쳐 2월부터 전면 사용을 예정한다. 파파게노는 그룹 외 약 70개 사업소를 포함해 도입 사업소가 200곳을 넘는다고 밝혔다.",
+      "numbers": "회사 발표 기준 135개 사업소와 본부, 그룹 외 약 70개 사업소, 1시간 회의당 약 30분의 기존 회의록 작성 시간. 실제 도입 후 절감 시간과 계약금액은 미확인.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000051.000098762.html"
+    },
+    {
+      "who": "어반데이터랩과 서울성모병원, 한국",
+      "what": "여러 제조사의 병리 이미지를 병원 EMR과 검사정보 시스템에 연결하는 디지털 병리 통합 이미지 관리 시스템",
+      "how": "2025년 12월부터 2026년 8월까지 약 8개월 실증을 거친 뒤 2026년 9월 1일부터 2031년 8월 31일까지 5년 계약으로 임상 병리 업무에 배치했다. 계약 기간 동안 유지보수와 서비스 수준 지원을 제공한다고 회사가 밝혔다.",
+      "numbers": "계약 기간 5년, 사전 실증 약 8개월, 회사의 한국 첫 상용 계약. 계약금액, 실제 처리량과 판독 개선 효과는 미확인.",
+      "source_url": "https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html"
+    },
+    {
+      "who": "Amesite NurseMagic Enterprise, 미국",
+      "what": "재가의료, 호스피스와 시니어 케어 기관의 간호 기록과 평가 서류를 기존 EMR 흐름에 넣는 기업용 AI 기록 서비스",
+      "how": "기관의 환자 수를 과금 기준으로 삼고, 기록 초안은 담당자가 검토하고 서명한 뒤 확정하는 구조로 제시한다. 기존 EMR을 교체하지 않는 도입을 회사가 강조했다.",
+      "numbers": "회사 발표 가격은 월 1,099달러, 환자 1,000명까지, 초과분은 환자 1명당 월 1달러, 12개월 계약. SEC 10-K 기준 2026 회계연도 매출 364,777달러, 순손실 3,095,838달러. 회사가 추정한 85퍼센트 매출총이익률은 감사 수치가 아님.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1807166/000121390026102676/ea0303992-10k_amesite.htm"
+    }
+  ],
+  "tools": [
+    {
+      "name": "AI지원さん 국내 정보 처리 모드",
+      "use": "AI 추론과 음성 전사를 일본 국내에 한정하고, 장애 시 해외 서비스로 자동 전환하지 않는 복지 현장용 기록 처리 옵션",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000050.000098762.html"
+    },
+    {
+      "name": "MeDIAuto IMS",
+      "use": "여러 제조사의 병리 이미지와 병원 EMR, 검사정보 시스템을 연결하고 새로운 AI 도구를 붙일 수 있는 디지털 병리 운영 기반",
+      "source_url": "https://new.urbandatalab.co.kr/solution/mediauto"
+    },
+    {
+      "name": "NurseMagic Enterprise",
+      "use": "기존 EMR에 간호 기록 초안을 넣고 환자 수에 따라 기업 요금을 조정하는 재가의료 기록 도구",
+      "source_url": "https://ir.amesite.com/news-events/press-releases/detail/228/amesite-grows-fiscal-2026-nursemagic-enterprise-revenue"
+    }
+  ],
+  "quote": {
+    "text": "5년의 공동 연구를 매일의 임상 운영으로 옮긴다.",
+    "author": "Chisung Ahn, Medicus CEO, 발언 번역",
+    "source_url": "https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html"
+  },
+  "newsletter": {
+    "title": "의료 AI의 첫 고객은 모델 사용자가 아니라 기록 책임자다",
+    "body_md": "이번 주 후보의 공통점은 AI 정확도를 크게 외치는 대신, 누가 기록을 승인하고 시스템이 멈추면 누가 고치는지에 가격을 붙였다는 점이다. 파파게노는 AHC그룹 135개 복지 및 개호 사업소의 법정위원회와 교육 회의를 본부에서 관리하는 전면 도입을 시작했다. 어반데이터랩은 서울성모병원과 5년 계약을 맺고 병리 이미지, EMR, 검사정보 시스템을 잇고 유지보수를 맡는다. Amesite는 재가의료기관에 1,000명까지 월 1,099달러, 초과 환자당 월 1달러의 기업 요금을 제시했다. 공개된 계약금액과 유지율은 부족하지만, 지불자는 직원이 아니라 기록과 운영을 책임지는 법인이다. 작은 사업자는 회의록, 청구, 안전 점검처럼 승인자가 분명한 한 업무를 골라 기본료, 처리량, 오류 대응 범위를 한 장의 가격표로 시험할 수 있다. 파파게노의 국내 처리 모드와 서울성모병원의 사람 승인 원칙은 보안과 책임이 기능의 부속 조건이 아니라 계약의 일부임을 보여준다. 이 자료는 성공을 확정하는 근거가 아니라, 운영 책임을 가격에 넣는 설계 후보다."
+  },
+  "newsletter_candidates": [
+    {
+      "title": "의료 AI의 첫 고객은 모델 사용자가 아니라 기록 책임자다",
+      "hook": "AI를 쓰는 사람과 돈을 내는 사람이 다르면, 가격표는 기능이 아니라 책임을 따라간다.",
+      "core_claim": "복지 본부, 병원과 재가의료기관은 AI 모델 자체보다 기록 누락, 시스템 연동과 유지보수 책임을 줄이는 운영 단위에 비용을 지불한다.",
+      "primary_case": "파파게노와 AHC그룹의 135개 복지 및 개호 사업소 전면 도입 계획",
+      "public_number": "135개 사업소, 2027년 1월 선행 운영, 2월 전면 사용 예정, 기존 1시간 회의당 약 30분의 회의록 작성 시간",
+      "payer": "여러 사업소의 기록과 품질을 책임지는 AHC그룹 본부",
+      "seven_day_action": "반복되는 회의록이나 안전 점검 하나를 골라 승인자, 저장 위치, 수정 횟수와 오류 대응 시간을 기록하고 기본료와 처리량 가격표를 만든다.",
+      "source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000051.000098762.html",
+        "https://ahc.co.jp/ir/report/report2026/",
+        "https://prtimes.jp/main/html/rd/p/000000050.000098762.html",
+        "https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html",
+        "https://www.sec.gov/Archives/edgar/data/1807166/000121390026102676/ea0303992-10k_amesite.htm"
+      ]
+    },
+    {
+      "title": "병원은 AI 모델보다 연결과 유지보수에 5년을 건다",
+      "hook": "병원이 돈을 낸 것은 진단 결과 한 줄이 아니라 여러 장비와 기록을 계속 이어주는 운영 기반이었다.",
+      "core_claim": "의료 AI의 상용화는 모델 판매보다 EMR, 검사정보 시스템, 병리 이미지와 사람의 승인 절차를 오래 유지하는 계약으로 시작될 수 있다.",
+      "primary_case": "어반데이터랩의 서울성모병원 MeDIAuto IMS 5년 공급 계약",
+      "public_number": "2026년 9월 1일부터 2031년 8월 31일까지 5년, 사전 실증 약 8개월",
+      "payer": "서울성모병원",
+      "seven_day_action": "새 도구를 붙이려는 업무 하나의 입력, 기록 위치, 최종 승인자, 장애 시 사람 대응 시간을 표로 만든다.",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html",
+        "https://new.urbandatalab.co.kr/about/history",
+        "https://new.urbandatalab.co.kr/solution/mediauto",
+        "https://healthcare.cmcseoul.or.kr/mw/healthinfo/issue/view.do?idx=551075",
+        "https://www.yna.co.kr/view/AKR20260227043900530"
+      ]
+    },
+    {
+      "title": "재가의료 AI는 환자 수를 가격표로 삼는다",
+      "hook": "간호 기록 도구는 사용자 수보다 기관이 책임지는 환자 수에 따라 계약을 키운다.",
+      "core_claim": "기관용 AI는 직원 좌석보다 실제 관리량과 기존 시스템 안에서 책임지는 기록 범위를 과금 기준으로 삼을 수 있다.",
+      "primary_case": "Amesite NurseMagic Enterprise의 환자 수 기반 요금제",
+      "public_number": "1,000명까지 월 1,099달러, 초과 환자당 월 1달러, 12개월 계약, SEC 10-K 기준 2026 회계연도 매출 364,777달러와 순손실 3,095,838달러",
+      "payer": "홈헬스, 호스피스, 전문 간호시설과 시니어 리빙 운영자",
+      "seven_day_action": "비식별 기록 20건으로 초안 작성 시간, 수정 횟수, 누락 항목과 최종 승인 시간을 측정한다.",
+      "source_urls": [
+        "https://ir.amesite.com/news-events/press-releases/detail/228/amesite-grows-fiscal-2026-nursemagic-enterprise-revenue",
+        "https://ir.amesite.com/news-events/press-releases/detail/226/amesite-announces-new-sales-win-under-nursemagic-minimum",
+        "https://www.sec.gov/Archives/edgar/data/1807166/000121390026102676/ea0303992-10k_amesite.htm",
+        "https://www.sec.gov/Archives/edgar/data/1807166/000121390026099345/ea030534601ex99-1.htm"
+      ]
+    }
+  ],
+  "variants": {
+    "blog": {
+      "title": "의료 AI는 모델보다 기록 책임자에게 먼저 팔린다",
+      "body_md": "의료 AI 계약서에서 가장 중요한 줄은 모델 이름이 아닙니다. 누가 기록을 승인하고, 오류가 나면 누가 고치며, 기존 시스템과 누가 연결할지에 관한 줄입니다. 최근 공개된 세 사례를 나란히 놓으면, 병원과 복지 법인이 돈을 내는 순간은 AI가 똑똑해 보일 때보다 운영 책임을 줄일 때에 가깝습니다.\n\n대표 사례는 일본 파파게노와 AHC그룹입니다. 파파게노는 12월 16일 AHC그룹의 전국 135개 복지 및 개호 사업소와 본부에 AI지원さん을 전면 도입하는 계획을 발표했습니다. 2027년 1월 본부 선행 운영과 전체 교육을 거쳐 2월부터 전 사업소에서 본격 사용한다는 일정입니다. 서비스가 맡는 일은 챗봇 대화가 아닙니다. 회의 음성을 문자로 바꾸고, 법정위원회와 교육, 훈련의 형식에 맞춰 회의록 초안을 만든 뒤, 각 사업소와 본부가 실행 여부와 기한을 함께 확인하는 일입니다. AHC는 한 시간 회의의 회의록 작성에 약 30분이 걸렸다고 설명합니다. 다만 이 수치는 도입 전 부담을 보여줄 뿐, 실제 도입 후 단축 시간은 아직 공개되지 않았습니다.\n\n이 계약에서 직접 돈을 내는 쪽은 회의에 참석한 직원이나 이용자가 아니라 여러 시설의 기록과 품질을 책임지는 본부입니다. 시설이 늘어날수록 누락된 위원회 기록, 교육 이력, 서류 양식을 확인하는 일이 본부의 반복 비용이 됩니다. 그래서 파파게노가 파는 것은 요약 기능 하나가 아니라 기록 형식, 기한 알림, 권한과 품질 관리가 이어지는 운영 묶음입니다. 파파게노는 12월 11일 국내 정보 처리 모드도 공개했습니다. 국내 모드에서는 AI 추론과 음성 전사를 일본 국내에서 처리하고, 장애가 나도 해외 서비스로 자동 전환하지 않는다고 안내합니다. 민감정보를 다루는 고객에게 보안 경계가 기능 목록만큼 중요한 구매 조건이 된 셈입니다.\n\n한국의 어반데이터랩은 같은 원리를 병리과에서 보여줍니다. Medicus의 발표에 따르면 서울성모병원과의 MeDIAuto IMS 계약은 2026년 9월 1일부터 2031년 8월 31일까지 5년입니다. 계약 전에는 2025년 12월부터 2026년 8월까지 약 8개월의 실증이 있었습니다. 여러 제조사의 병리 이미지를 한 화면에 모으고, 병원 EMR과 검사정보 시스템을 연결하며, 계약 기간 동안 유지보수와 서비스 수준 지원을 제공하는 구조입니다. 진단 AI만 따로 파는 계약이라면 다른 모델이나 장비가 바뀔 때마다 다시 붙여야 합니다. 반면 운영 기반을 맡으면 병원은 도구를 교체해도 기록 흐름을 유지할 수 있습니다. 다만 계약금액, 실제 처리량과 판독 개선 효과는 공개되지 않았습니다.\n\n작은 사업자가 적용할 방법은 두 가지입니다. 첫째, AI 기능이 아니라 누락되면 비용이 생기는 업무 하나를 고르세요. 회의록, 청구 서류, 안전 점검, 고객 상담 기록처럼 최종 승인자가 있는 업무가 좋습니다. 둘째, 가격표에 처리량과 책임 범위를 같이 적으세요. 월 몇 건까지인지, 초과 건당 얼마인지, 오류가 나면 몇 시간 안에 사람이 보는지, 데이터가 어디에 저장되는지를 한 장에 보여줘야 합니다. 이 구조는 매출이나 이익을 보장하지 않지만, 고객이 무엇에 돈을 내는지와 공급자가 무엇을 책임지는지를 먼저 검증하게 합니다.\n\n출처\n\n- [파파게노와 AHC그룹 전면 도입 발표](https://prtimes.jp/main/html/rd/p/000000051.000098762.html)\n- [파파게노 국내 정보 처리 모드](https://prtimes.jp/main/html/rd/p/000000050.000098762.html)\n- [Medicus와 서울성모병원 5년 계약 발표](https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html)\n- [Amesite SEC 10-K](https://www.sec.gov/Archives/edgar/data/1807166/000121390026102676/ea0303992-10k_amesite.htm)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)\n\n*대표 이미지에는 파파게노 공식 제품 페이지의 제품 화면을 사용했습니다. 본문은 공개 자료를 요약하고 재구성했습니다.*"
+    },
+    "threads": [
+      "의료 AI의 첫 고객은 모델을 쓰는 직원이 아니라 기록 책임자입니다. 파파게노는 AHC그룹의 전국 135개 복지 및 개호 사업소와 본부에 AI지원さん을 도입합니다. 2027년 1월 본부 운영과 교육, 2월 전 사업소 사용 예정입니다. 1시간 회의에 약 30분 걸리던 회의록을 법정위원회와 교육 기록까지 한 화면에서 관리합니다. 실제 시간 절감은 아직 확인 전입니다.",
+      "병원은 진단 모델만 사지 않습니다. 어반데이터랩은 서울성모병원과 5년 계약으로 여러 제조사의 병리 이미지, EMR과 검사정보 시스템을 연결하고 유지보수를 맡습니다. Amesite는 재가의료기관에 1,000명까지 월 1,099달러, 초과 환자당 월 1달러를 제시했습니다. 공통점은 AI 기능이 아니라 기록량과 운영 책임이 가격표를 키운다는 점입니다."
+    ],
+    "instagram": {
+      "caption": "의료 AI의 첫 고객은 모델을 쓰는 직원이 아니라 기록 책임자입니다.\n\n파파게노는 AHC그룹의 전국 135개 복지 및 개호 사업소와 본부에 AI지원さん을 전면 도입할 계획을 발표했습니다. 2027년 1월 본부 선행 운영과 교육을 거쳐 2월부터 전 사업소 사용을 예정합니다. 1시간 회의에 약 30분 걸리던 회의록 작성, 법정위원회와 교육 기록을 한 화면에서 관리하는 구조입니다. 실제 도입 후 시간 절감은 아직 공개되지 않았습니다.\n\n어반데이터랩은 서울성모병원과 5년 계약으로 병리 이미지, EMR과 검사정보 시스템을 연결하고 유지보수를 맡습니다. Amesite는 환자 1,000명까지 월 1,099달러, 초과분은 환자 한 명당 월 1달러를 더하는 기업 요금을 제시했습니다.\n\n작은 사업자는 AI 기능보다 누락되면 비용이 생기는 회의록, 청구, 안전 점검 하나를 골라 승인자, 처리량, 오류 대응 시간을 가격표에 적어보세요.\n\n출처는 카드와 본문에 표시했습니다.\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)",
+      "hashtags": "#비즈니스인사이트 #헬스케어비즈니스 #시니어비즈니스 #의료AI #복지서비스 #업무자동화 #B2B소프트웨어 #가격전략",
+      "cards": [
+        "의료 AI의 첫 고객은 모델 사용자가 아니라 기록 책임자",
+        "파파게노와 AHC그룹\n135개 복지 및 개호 사업소와 본부에 전면 도입 예정",
+        "2027년 1월 선행 운영과 교육\n2월부터 전 사업소 사용 예정",
+        "서울성모병원과 어반데이터랩\n5년 계약으로 병리 이미지, EMR과 검사정보 시스템을 연결",
+        "Amesite NurseMagic Enterprise\n1,000명까지 월 1,099달러\n초과 환자당 월 1달러",
+        "가격표에 같이 적을 것\n승인자, 처리량, 데이터 위치와 오류 대응 시간",
+        "AI를 팔기 전에\n누가 기록을 책임지고 돈을 내는지 정하세요"
+      ]
+    },
+    "youtube": {
+      "title": "의료 AI의 첫 고객은 모델이 아니라 기록 책임자다",
+      "hook": "의료 AI 계약서에서 가장 중요한 줄은 모델 이름이 아닙니다. 누가 기록을 승인하고 오류가 나면 누가 고치는지에 관한 줄입니다.",
+      "script": "의료 AI의 첫 고객은 모델을 쓰는 직원이 아니라 기록 책임자입니다.\n\n첫 사례는 일본 파파게노와 AHC그룹입니다. 파파게노는 AHC그룹의 전국 135개 복지 및 개호 사업소와 본부에 AI지원さん을 전면 도입하는 계획을 2026년 12월 16일 발표했습니다. 2027년 1월 본부 선행 운영과 전체 교육을 진행하고, 2월부터 전 사업소 사용을 예정합니다. 이 서비스가 맡는 일은 단순한 챗봇 대화가 아닙니다. 회의 음성을 문자로 바꾸고, 법정위원회와 교육, 훈련에 맞는 회의록 초안을 만들고, 각 사업소의 진행 상황을 본부가 확인합니다. AHC는 한 시간 회의에 약 30분이 회의록 작성에 걸렸다고 설명했습니다. 하지만 실제 도입 후 시간 절감은 아직 공개되지 않았습니다.\n\n두 번째는 한국의 어반데이터랩입니다. 서울성모병원과 2026년 9월 1일부터 2031년 8월 31일까지 5년 계약을 맺었습니다. 계약 전에는 약 8개월의 실증이 있었습니다. 여러 제조사의 병리 이미지를 한 화면에 모으고, 병원 EMR과 검사정보 시스템을 연결하며, 계약 기간 동안 유지보수와 서비스 수준 지원을 제공하는 구조입니다. 진단 모델 하나보다 병원의 기록 흐름을 오래 유지하는 기반을 판 셈입니다. 계약금액과 실제 처리량, 판독 개선 효과는 공개되지 않았습니다.\n\n세 번째는 미국 Amesite의 NurseMagic Enterprise입니다. 기관의 환자 수를 과금 기준으로 삼습니다. 1,000명까지 월 1,099달러이고, 그보다 많으면 환자 한 명당 월 1달러를 더합니다. 계약 기간은 12개월입니다. SEC 10-K에서 2026 회계연도 매출은 364,777달러, 순손실은 3,095,838달러로 확인됩니다. 회사가 제시한 85퍼센트 매출총이익률은 감사 수치가 아닙니다. 가격이 공개됐다고 사업이 검증된 것은 아닙니다. 다만 직원 수보다 기관이 책임지는 환자 수를 가격 단위로 삼았다는 점은 분명합니다.\n\n세 사례의 공통점은 AI가 더 똑똑하다는 주장이 아닙니다. 누가 기록을 승인하고, 데이터가 어디를 거치며, 오류가 나면 누가 대응하는지까지 상품에 포함했다는 점입니다. 작은 사업자라면 회의록, 청구 서류, 안전 점검처럼 최종 승인자가 있는 업무 하나를 고르고, 월 처리량, 초과 비용, 저장 위치와 사람의 대응 시간을 한 장의 가격표로 만들어 보세요.\n\n의료와 복지에서는 모델 이름보다 책임 범위가 먼저 계약이 됩니다. 실제 전환율과 유지율을 확인하기 전까지는 가격표를 사업 성과로 부르지 않는 것이 안전합니다.\n\n출처는 설명란에 남깁니다. [파파게노와 AHC그룹](https://prtimes.jp/main/html/rd/p/000000051.000098762.html), [파파게노 국내 정보 처리 모드](https://prtimes.jp/main/html/rd/p/000000050.000098762.html), [Medicus와 서울성모병원](https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html), [Amesite SEC 10-K](https://www.sec.gov/Archives/edgar/data/1807166/000121390026102676/ea0303992-10k_amesite.htm)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    }
+  },
+  "sources_used": [
+    {
+      "name": "파파게노와 AHC그룹 전면 도입 발표",
+      "url": "https://prtimes.jp/main/html/rd/p/000000051.000098762.html"
+    },
+    {
+      "name": "파파게노 국내 정보 처리 모드 발표",
+      "url": "https://prtimes.jp/main/html/rd/p/000000050.000098762.html"
+    },
+    {
+      "name": "AHC그룹 2026년 주주 대상 보고서",
+      "url": "https://ahc.co.jp/ir/report/report2026/"
+    },
+    {
+      "name": "Medicus와 서울성모병원 5년 계약 발표",
+      "url": "https://www.prnewswire.com/news-releases/medicus-deploys-vendor-neutral-digital-pathology-platform-at-seoul-st-marys-hospital-under-five-year-agreement-302968614.html"
+    },
+    {
+      "name": "어반데이터랩 연혁",
+      "url": "https://new.urbandatalab.co.kr/about/history"
+    },
+    {
+      "name": "어반데이터랩 MeDIAuto IMS 소개",
+      "url": "https://new.urbandatalab.co.kr/solution/mediauto"
+    },
+    {
+      "name": "서울성모병원 의료 AI와 디지털 병리 데이터 소개",
+      "url": "https://healthcare.cmcseoul.or.kr/mw/healthinfo/issue/view.do?idx=551075"
+    },
+    {
+      "name": "연합뉴스 디지털 병리 연구 인프라 보도",
+      "url": "https://www.yna.co.kr/view/AKR20260227043900530"
+    },
+    {
+      "name": "Amesite 2026 회계연도 SEC 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807166/000121390026102676/ea0303992-10k_amesite.htm"
+    },
+    {
+      "name": "Amesite NurseMagic Enterprise 공식 IR",
+      "url": "https://ir.amesite.com/news-events/press-releases/detail/228/amesite-grows-fiscal-2026-nursemagic-enterprise-revenue"
+    },
+    {
+      "name": "Amesite 최소 기업 요금 공식 발표",
+      "url": "https://ir.amesite.com/news-events/press-releases/detail/226/amesite-announces-new-sales-win-under-nursemagic-minimum"
+    },
+    {
+      "name": "파파게노 AI지원さん 공식 제품 페이지",
+      "url": "https://papageno.co.jp/ai-shien/"
+    }
+  ],
+  "disclaimer": "⚠️ 본 콘텐츠는 공개된 자료를 요약하고 재구성한 정보 제공용이며, 특정 수익이나 투자를 보장하지 않습니다. 인용된 사례와 수치는 각 출처의 주장이며, 실행과 판단의 책임은 본인에게 있습니다."
+}
