@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-23",
+  "generated_at_kst": "2026-12-23T12:06:53+09:00",
+  "mode": "new",
+  "headline": "시니어 AI는 앱보다 가족이 연결하는 기기로 시작한다",
+  "insights": [
+    {
+      "title": "AI 전화의 가격표에는 모델보다 번호와 통화 시간이 먼저 나온다",
+      "summary": "KAT Cloud는 AI 전화 기능을 한 덩어리로 팔지 않고 번호, 기본료, 발신과 수신 시간, AI 응대 시간으로 나눠 공개한다. 개인 플랜은 월 5,000원, 비즈니스 플랜은 월 50,000원이며 받는 전화 AI 상담은 분당 30원이다. 12월 22일 보도에서 확인된 KAT Network 계획과 MRR 증가는 회사 설명으로, 실제 매출이나 유지율로 확정하지 않는다.",
+      "takeaway": "AI 서비스를 만들 때 모델 이름보다 전화번호, 사용량, 사람에게 넘기는 순간의 비용부터 가격표에 적어라.",
+      "source_type": "media",
+      "source_name": "KAT Cloud 공식 요금표와 머니투데이, 벤처스퀘어 보도",
+      "source_url": "https://katcloud.kr/pricing"
+    },
+    {
+      "title": "시니어 AI는 앱을 배우게 하기보다 식탁 위 기기를 판다",
+      "summary": "독일 SteffiCare는 스마트폰 앱이 아니라 화면이 있는 음성 기기와 가족용 앱을 묶어 고령자와 가족을 겨냥한다. 공식 표시 가격은 기기 349유로와 월 34.99유로이며 창업자 에디션은 300대로 제한된다. 2027년 1월 출시 예정이고 가격과 구독 조건은 아직 최종 확정이 아니다.",
+      "takeaway": "고령자 상품은 사용자가 앱을 익히게 하기 전에 가족의 설정과 지원, 시설의 관리 화면을 함께 설계하라.",
+      "source_type": "media",
+      "source_name": "SteffiCare 공식 사이트와 프레스 페이지, F4 조사",
+      "source_url": "https://stefficare.com/"
+    },
+    {
+      "title": "혼자 만든 AI 디자인 도구는 무료 배포와 상업용 라이선스로 갈라 판다",
+      "summary": "스위스 1인 사업자 Elia Kuratli의 Arc UI는 무료 코어 라이브러리와 MCP를 배포 경로로 열고, 상업용 프로젝트에 쓸 Pro 소스와 업데이트를 유료로 제공한다. 공식 가격은 연 149달러, 평생 249달러, 팀 평생 799달러다. 창업자 인터뷰의 매출과 평생권 선택 비중은 자기 보고로 표시해야 한다.",
+      "takeaway": "무료 자료가 실제 작업 흐름에 들어가게 만든 뒤, 유료 구간에는 소스, 상업 사용권과 업데이트처럼 비용이 분명한 권리를 붙여라.",
+      "source_type": "blog",
+      "source_name": "Arc UI 공식 요금표와 Businessmaxxing 창업자 인터뷰",
+      "source_url": "https://uiarc.dev/pricing"
+    },
+    {
+      "title": "개호 AI는 범용 챗봇 대신 서식과 최종 검수까지 상품에 넣는다",
+      "summary": "Exa Enterprise AI는 2026년 12월 18일부터 회의록, 개호 기록, 시프트와 케어플랜 초안을 돕는 30종 이상의 AI 에이전트를 일본 개호 현장용으로 제공한다. CloudLabo는 기록과 감사 지원을 한 사업소 단위 월 39,800엔으로 제시하고, AI 결과의 타당성 판단과 최종 확정은 직원이 맡는다고 명시한다.",
+      "takeaway": "업종형 AI는 기능 수보다 현장 서식, 권한과 사람이 승인하는 마지막 단계를 한 상품으로 묶어라.",
+      "source_type": "media",
+      "source_name": "Exa Enterprise AI 공식 발표와 CloudLabo Care AI Partner 요금표",
+      "source_url": "https://exawizards.com/archives/33585/"
+    }
+  ],
+  "trends": [
+    {
+      "theme": "시니어 AI의 화면이 두 갈래로 나뉜다",
+      "summary": "고령자는 음성으로 기기를 쓰고, 가족은 앱으로 설정하며, 시설 직원은 대시보드로 일정과 요청을 관리하는 구조가 나타난다. 한 사용자에게 같은 앱을 강요하기보다 사용 상황별 화면을 나누는 방식이다.",
+      "why_now": "고령자 대상 서비스는 디지털 숙련도를 전제로 하면 설치와 반복 사용이 막히기 쉽다. SteffiCare가 가정용 기기와 가족 앱, 시설용 관리 화면을 함께 내놓은 것은 구매자와 사용자의 조작 환경을 분리하려는 시도다.",
+      "source_url": "https://stefficare.com/pflegeeinrichtungen/"
+    },
+    {
+      "theme": "AI 개발 도구가 무료 배포에서 라이선스 장사로 이동한다",
+      "summary": "Arc UI는 무료 코어와 MCP로 개발자의 작업 흐름에 들어간 뒤, 상업용 소스와 향후 업데이트를 연간권, 평생권과 팀권으로 판매한다. 무료 이용자 수를 곧바로 매출로 바꾸지 않고 권리의 범위를 과금 단위로 만든다.",
+      "why_now": "AI가 코드를 만들수록 디자인 품질과 상업적 사용 범위를 함께 해결하려는 개발자의 요구가 커지고 있다. 무료 배포는 발견 경로이고 유료 라이선스는 납품 위험을 줄이는 계약이 된다.",
+      "source_url": "https://uiarc.dev/terms"
+    },
+    {
+      "theme": "개호 AI의 도입 단위가 모델에서 사업소로 좁혀진다",
+      "summary": "일본 개호용 AI 서비스는 기록, 시프트, 감사 전 확인과 권한을 현장 서식에 맞춰 제공한다. CloudLabo는 사업소 단위 가격을 공개했고, Exa Enterprise AI는 30종 이상의 업무별 에이전트를 표준 탑재했다.",
+      "why_now": "일본 후생노동성은 2040년도에 약 272만명의 개호 직원이 필요하다고 추계했다. 인력 부족이 커질수록 범용 도구보다 현장에서 바로 쓰는 기록과 승인 흐름이 구매 이유가 된다.",
+      "source_url": "https://www.mhlw.go.jp/stf/newpage_02977.html"
+    }
+  ],
+  "cases": [
+    {
+      "who": "KAT 한국에이아이통신, 한국",
+      "what": "AI 에이전트 개발사와 기업의 전화 연결을 위한 통신 인프라와 AI 전화 응대 서비스를 제공한다.",
+      "how": "KAT Cloud는 전화번호, SIP 연결, AI 상담, 녹취와 사용량 예산을 나눠 제공한다. 회사는 AI 에이전트 간 통신망인 KAT Network와 AI 발신 표시 기능을 개발 중이라고 밝혔다. AI 개발사와 소상공인, 기업이 서로 다른 지불자다.",
+      "numbers": "공식 요금표 기준 개인 월 5,000원, 비즈니스 월 50,000원, 개인 포함 발신 70분과 수신 500분, 비즈니스 포함 발신 400분과 수신 3,000분, 받는 전화 AI 상담 분당 30원. 50여종 에이전트 공급, 최대 3만건 동시통화, 10월 MRR 70퍼센트 증가와 11월 123퍼센트 증가는 회사 설명 또는 보도에 인용된 주장으로 실제 매출과 유지율은 확인되지 않았다.",
+      "source_url": "https://katcloud.kr/pricing"
+    },
+    {
+      "who": "SteffiCare, 독일",
+      "what": "고령자 가정과 돌봄 시설을 위한 음성 기반 AI 동반 기기, 가족 앱과 직원 대시보드를 만든다.",
+      "how": "고령자는 계정이나 메뉴 없이 기기를 불러 대화하고, 가족은 앱으로 사진, 메시지, 일정과 연락처를 설정한다. 시설은 대시보드에서 식사, 일정, 알림과 이용자 요청을 관리한다. 회사는 Steffi가 의료기기나 긴급 알람 시스템이 아니라고 명시한다.",
+      "numbers": "공식 표시 가격은 기기 349유로 일시금과 월 34.99유로, 창업자 에디션 300대, 2027년 1월 출시 예정이다. 예약은 무료이고 구속력이 없으며 가격과 구독 조건은 최종 확정 전이다. 시설 계약 가격, 실제 고객 수와 유지율은 공개되지 않았다.",
+      "source_url": "https://stefficare.com/reservierung/"
+    },
+    {
+      "who": "Arc UI, 스위스",
+      "what": "AI로 웹사이트와 앱을 만드는 개발자를 위한 UI 컴포넌트와 블록 라이브러리다.",
+      "how": "무료 코어 라이브러리와 MCP를 공개해 개발자의 작업 흐름에 들어가고, Pro 소스는 개인, 클라이언트와 상업용 프로젝트에서 쓸 수 있는 라이선스로 판매한다. 연간권, 평생권과 최대 10인 팀권을 나눠 반복 업데이트와 일시 결제를 분리했다.",
+      "numbers": "공식 가격은 Pro 연 149달러, Pro 평생 249달러, 팀 평생 799달러다. 창업자 인터뷰에서 누적 매출 약 95,000달러와 평생권 선택 80퍼센트에서 90퍼센트를 언급했지만 자기 보고이며 결제 자료로 독립 검증되지 않았다.",
+      "source_url": "https://uiarc.dev/pricing"
+    },
+    {
+      "who": "Exa Enterprise AI, 일본",
+      "what": "개호 현장의 회의록, 개호 기록, 시프트와 케어플랜 초안을 지원하는 업무형 생성 AI 서비스다.",
+      "how": "2026년 12월 18일부터 개호 업무에 맞춘 30종 이상의 AI 에이전트를 표준 제공하고, 국내 데이터 처리와 역할별 접근권한, Word, Excel, PowerPoint 출력 기능을 제시한다. 가격과 고객 수는 공개되지 않았다.",
+      "numbers": "2026년 12월 18일 제공 시작, 30종 이상 에이전트. 일본 후생노동성은 2040년도 개호 직원 필요 수를 약 272만명으로 추계했으며 이는 시장 배경이지 Exa 서비스의 성과가 아니다.",
+      "source_url": "https://exawizards.com/archives/33585/"
+    },
+    {
+      "who": "CloudLabo Care AI Partner, 일본",
+      "what": "개호 사업소의 기록, 관리, 감사 전 확인과 대시보드를 묶은 업무 지원 클라우드다.",
+      "how": "사업소별 이용자와 직원 정보, 권한을 설정하고 기록 초안과 누락 확인을 제공한다. SNS AI Partner와 함께 채용과 지역 발신을 묶은 세트도 제안한다. AI는 기록의 초안과 요약까지만 만들고 내용의 타당성 판단과 최종 확정은 직원이 한다.",
+      "numbers": "Care AI 단독 월 39,800엔, 1사업소 기준, SNS AI와 2클라우드 세트 월 59,800엔, 세전. 무료 데모를 제공하며 실제 고객 수, 매출과 유지율은 공개되지 않았다.",
+      "source_url": "https://cloudlab.co.jp/care-ai-partner"
+    }
+  ],
+  "tools": [
+    {
+      "name": "KAT Cloud",
+      "use": "번호, SIP, AI 통화와 사용량 예산을 분리해 전화 자동화의 원가를 계산하는 인프라",
+      "source_url": "https://katcloud.kr/pricing"
+    },
+    {
+      "name": "Arc UI",
+      "use": "무료 컴포넌트와 MCP로 AI 개발 흐름에 UI 기준을 붙이고 상업용 소스를 라이선스하는 도구",
+      "source_url": "https://uiarc.dev/pricing"
+    },
+    {
+      "name": "Care AI Partner",
+      "use": "개호 기록의 AI 초안, 감사 전 확인과 사업소 대시보드를 한 가격 단위로 시험하는 클라우드",
+      "source_url": "https://cloudlab.co.jp/care-ai-partner"
+    }
+  ],
+  "quote": {
+    "text": "Steffi는 방문을 대신하지 않고 그 사이의 날을 가볍게 만든다.",
+    "author": "SteffiCare",
+    "source_url": "https://stefficare.com/"
+  },
+  "newsletter": {
+    "title": "시니어 AI의 첫 결제자는 앱 사용자가 아니다",
+    "body_md": "시니어 AI의 첫 문제는 모델 성능보다 조작 환경이다. 독일 SteffiCare는 고령자가 계정이나 메뉴를 배우지 않아도 음성으로 쓰는 탁상 기기와 가족용 앱을 함께 설계했다. 공식 표시 가격은 기기 349유로 일시금과 월 34.99유로, 창업자 에디션 300대이며 2027년 1월 출시 예정이다. 가격과 구독 조건은 아직 최종 확정 전이다.\n\n이 구조에서 고령자는 기기를 쓰고 가족은 사진, 일정과 연락처를 설정한다. 돌봄 시설에서는 직원이 대시보드로 식사, 알림과 요청을 관리한다. 즉 한 제품 안에서 사용자, 설정자와 구매 결정자가 갈린다. 실제 가족 결제 비중, 시설 계약 가격과 90일 사용률은 공개되지 않았으므로 매출이나 돌봄 효과로 확대하면 안 된다.\n\n작은 사업자는 7일 동안 앱을 가르치는 대신 가족 5명과 고령자 5명에게 음성 또는 종이 프로토타입을 보여주고 설치 시간, 반복 사용, 가족 개입 횟수와 다시 쓸 의향을 기록해 볼 수 있다. 기능을 늘리기 전에 누가 쉽게 쓰고 누가 설정하며 누가 돈을 내는지 분리하는 실험이다."
+  },
+  "newsletter_candidates": [
+    {
+      "title": "시니어 AI의 첫 결제자는 앱 사용자가 아니다",
+      "hook": "고령자가 앱을 열지 않는다면, 가족이 설정하고 결제하는 기기부터 만들어야 한다.",
+      "core_claim": "SteffiCare는 계정과 메뉴가 없는 탁상 기기, 가족 앱과 시설 대시보드를 한 제품으로 묶어 사용자와 구매 결정자의 조작 환경을 나눈다.",
+      "primary_case": "SteffiCare",
+      "public_number": "기기 349유로 일시금, 월 34.99유로, 창업자 에디션 300대, 2027년 1월 출시 예정, 가격과 구독 조건은 최종 확정 전",
+      "payer": "가정에서는 가족이 구매와 설정을 맡는 구조로 보이지만 실제 결제자 비중은 미공개, 시설 도입 가격도 미공개",
+      "seven_day_action": "고령자 5명과 가족 5명에게 메뉴 없는 음성 프로토타입을 보여주고 설치 시간, 반복 사용, 가족 개입 횟수와 재사용 의향을 기록한다.",
+      "source_urls": [
+        "https://stefficare.com/",
+        "https://stefficare.com/reservierung/",
+        "https://stefficare.com/pflegeeinrichtungen/",
+        "https://www.f4.fund/startups/stefficare"
+      ]
+    },
+    {
+      "title": "AI 전화는 통화가 아니라 번호와 사용량을 판다",
+      "hook": "AI가 전화를 잘 받는다는 말보다 누가 번호를 내고 몇 분을 쓰는지가 먼저 가격표에 있어야 한다.",
+      "core_claim": "KAT Cloud는 AI 전화 인프라를 기본료, 번호, 통화 시간과 AI 응대 시간으로 나눠 과금하며 AI 에이전트 개발사와 기업을 서로 다른 지불자로 둔다.",
+      "primary_case": "KAT 한국에이아이통신",
+      "public_number": "개인 월 5,000원, 비즈니스 월 50,000원, 받는 전화 AI 상담 분당 30원, 회사 설명 기준 50여종 에이전트 공급과 최대 3만건 동시통화",
+      "payer": "AI 에이전트 개발사, 소상공인과 기업",
+      "seven_day_action": "전화 업무 30건을 모아 기본료, 번호, 통화료, AI 처리 시간과 사람에게 넘긴 비용을 건별로 계산한다.",
+      "source_urls": [
+        "https://katcloud.kr/pricing",
+        "https://katcloud.kr/faq",
+        "https://www.mt.co.kr/amp/future/2026/12/22/2026122210290084622",
+        "https://www.venturesquare.net/1139115/"
+      ]
+    },
+    {
+      "title": "무료 AI 도구는 상업용 권리에서 결제된다",
+      "hook": "무료 컴포넌트가 퍼지는 것과 개발자가 납품에 써도 되는 것은 다른 상품이다.",
+      "core_claim": "Arc UI는 무료 코어와 MCP를 배포 경로로 사용하고 상업용 Pro 소스, 미래 업데이트와 팀 사용 권리를 연간권, 평생권과 팀권으로 구분한다.",
+      "primary_case": "Arc UI",
+      "public_number": "Pro 연 149달러, 평생 249달러, 팀 평생 799달러, 창업자 매출 수치는 자기 보고",
+      "payer": "AI로 웹사이트와 앱을 만드는 개발자, 에이전시와 최대 10인 팀",
+      "seven_day_action": "무료 템플릿 하나를 배포하고 10명에게 개인 사용, 상업 납품과 팀 협업 중 어떤 권리에 실제 결제 의향이 있는지 확인한다.",
+      "source_urls": [
+        "https://uiarc.dev/pricing",
+        "https://uiarc.dev/terms",
+        "https://businessmaxxing.com/episode/2026-12-20-i-built-a-website-that-made-95k-in-45-days-o855ndrwoa",
+        "https://gtmsauce.com/companies/ui-arc"
+      ]
+    },
+    {
+      "title": "개호 AI는 모델 수보다 서식과 승인 범위를 판다",
+      "hook": "시설이 사는 것은 AI 이름이 아니라 기록이 어디까지 자동으로 초안되고 누가 마지막에 승인하는지다.",
+      "core_claim": "Exa Enterprise AI와 CloudLabo는 개호 기록, 시프트, 감사 전 확인과 권한을 업무 흐름에 넣고, CloudLabo는 1사업소 월 요금과 직원 최종 승인을 공개한다.",
+      "primary_case": "Exa Enterprise AI와 CloudLabo Care AI Partner",
+      "public_number": "Exa는 30종 이상 에이전트와 2026년 12월 18일 제공 시작, CloudLabo는 1사업소 월 39,800엔, SNS AI 세트 월 59,800엔, 세전",
+      "payer": "개호 시설과 사업소 운영 법인",
+      "seven_day_action": "기록 20건을 익명화해 초안, 수정, 최종 승인에 걸린 시간을 기록하고 사업소 단위 가격과 처리량을 비교한다.",
+      "source_urls": [
+        "https://exawizards.com/archives/33585/",
+        "https://cloudlab.co.jp/care-ai-partner",
+        "https://www.mhlw.go.jp/stf/newpage_02977.html"
+      ]
+    }
+  ],
+  "variants": {
+    "blog": {
+      "title": "시니어 AI는 앱보다 가족이 연결하는 기기로 시작한다",
+      "body_md": "고령자용 AI 제품을 만들 때 가장 먼저 물어야 할 것은 모델의 성능이 아닙니다. 사용자가 앱을 혼자 열고 설정할 수 있는가, 아니면 가족이 먼저 연결해 줘야 하는가입니다. 이 순서를 바꾸면 같은 AI도 전혀 다른 상품이 됩니다.\n\n독일 베를린의 SteffiCare는 스마트폰 앱만 내놓지 않았습니다. 고령자가 계정이나 메뉴를 배우지 않아도 이름을 불러 대화할 수 있는 탁상 기기, 가족이 사진과 메시지, 일정과 연락처를 설정하는 앱, 돌봄 시설 직원이 식사와 알림, 이용자 요청을 관리하는 대시보드를 함께 제시합니다. 한 제품 안에서 사용자와 설정자, 운영자가 갈리는 구조입니다.\n\n가격표도 이 설계를 보여줍니다. SteffiCare가 공식 사이트에 표시한 창업자 에디션은 기기 349유로 일시금에 월 34.99유로입니다. 첫 300대 한정이고 2027년 1월 출시 예정입니다. 예약은 무료이며 구속력이 없고 가격과 구독 조건은 아직 최종 확정 전입니다. 따라서 이 숫자를 매출이나 시장 검증으로 읽을 수는 없습니다. 시설 계약 가격, 실제 고객 수와 90일 사용률도 공개되지 않았습니다.\n\n그럼에도 돈이 되는 지점은 분명합니다. 고령자에게 앱 사용법을 더 가르치는 대신, 가족이 원격으로 설정하고 반복 지원하도록 만들면 서비스가 시작되는 장면이 달라집니다. 공식 사이트도 이 기기가 의료기기나 긴급 알람 시스템이 아니라고 밝힙니다. 핵심은 진단이 아니라 매일 쓰는 대화, 가족 연결과 생활 알림을 한 화면에 놓는 일입니다. 이것은 회사의 성과가 아니라, 사용자와 비용 부담자를 분리한 상품 설계에 대한 편집부의 해석입니다.\n\n작은 사업자는 두 가지를 바로 시험할 수 있습니다. 첫째, 사용자와 설정자, 지불자를 한 장에 따로 적으세요. 고령자가 쓰고 자녀가 설정하며 가족이 결제할 수도 있고, 시설 이용자가 쓰고 운영 법인이 비용을 낼 수도 있습니다. 둘째, 기능을 늘리기 전에 7일짜리 메뉴 없는 실험을 하세요. 고령자 5명과 가족 5명에게 음성 또는 종이 프로토타입을 보여주고 설치 시간, 반복 사용 횟수, 가족 개입 횟수와 다시 쓸 의향을 기록하면 됩니다.\n\n시니어 AI의 첫 상품은 더 똑똑한 앱이 아닐 수 있습니다. 사용자의 손을 덜 빌리고, 가족과 시설의 책임을 선명하게 나누는 기기와 운영 화면일 수 있습니다. 실제 결제와 유지율을 확인하기 전까지는 가능성으로만 다루고, 가격표와 사용 기록으로 다음 판단을 이어가야 합니다.\n\n출처\n\n- [SteffiCare 공식 사이트](https://stefficare.com/)\n- [SteffiCare 예약 페이지](https://stefficare.com/reservierung/)\n- [SteffiCare 시설용 안내](https://stefficare.com/pflegeeinrichtungen/)\n- [SteffiCare 프레스 페이지](https://stefficare.com/presse/)\n- [F4 SteffiCare 조사](https://www.f4.fund/startups/stefficare)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    },
+    "threads": [
+      "고령자용 AI는 앱 설치를 늘리는 것보다, 앱을 못 쓰는 사람에게 가족이 연결해 주는 기기를 만드는 쪽이 먼저일 수 있습니다. 독일 SteffiCare는 음성으로 쓰는 탁상 기기와 가족 앱을 함께 제시합니다. 공식 표시 가격은 기기 349유로, 월 34.99유로, 창업자 에디션 300대이며 2027년 1월 출시 예정입니다. 가격은 아직 최종 확정 전입니다.",
+      "Steffi는 계정이나 메뉴 없이 불러 쓰고, 가족은 앱으로 사진, 메시지, 일정과 연락처를 설정합니다. 돌봄 시설에서는 직원이 대시보드로 식사, 알림과 이용자 요청을 관리합니다. 회사는 의료기기나 긴급 알람 시스템이 아니라고 밝힙니다. 핵심은 AI가 돌봄을 대신한다는 말이 아니라, 사용자와 설정자의 화면을 나눈 설계입니다.",
+      "작은 사업자는 사용자, 설정자와 지불자를 한 장에 나눠 적어 보세요. 고령자 5명과 가족 5명에게 메뉴 없는 음성 프로토타입을 보여주고 설치 시간, 반복 사용과 가족 개입 횟수를 7일 기록하면 됩니다. 출처: [SteffiCare](https://stefficare.com/), [가격](https://stefficare.com/reservierung/), [시설용 안내](https://stefficare.com/pflegeeinrichtungen/)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    ],
+    "instagram": {
+      "caption": "고령자용 AI는 앱을 더 쉽게 만드는 것보다, 앱을 배우지 않아도 되는 기기를 만드는 쪽에서 시작할 수 있습니다.\n\n독일 SteffiCare는 음성으로 부르는 탁상 기기, 가족용 앱과 돌봄 시설용 대시보드를 함께 설계했습니다. 공식 표시 가격은 기기 349유로와 월 34.99유로, 창업자 에디션 300대입니다. 2027년 1월 출시 예정이고 가격과 구독 조건은 아직 최종 확정 전입니다.\n\n고령자는 기기를 쓰고 가족은 사진, 일정과 연락처를 설정합니다. 시설 직원은 식사, 알림과 요청을 관리합니다. 회사는 의료기기나 긴급 알람 시스템이 아니라고 밝힙니다. 실제 고객 수와 유지율이 확인되기 전까지는 성과가 아니라 상품 설계 사례로 봐야 합니다.\n\n작은 사업자는 사용자, 설정자와 지불자를 나눠 그리고 7일 동안 설치 시간과 반복 사용을 기록해 보세요.\n\n출처: [SteffiCare](https://stefficare.com/), [예약 페이지](https://stefficare.com/reservierung/)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)",
+      "hashtags": "#비즈니스인사이트 #시니어비즈니스 #헬스케어비즈니스 #에이징테크 #AI비즈니스 #가격전략 #돌봄서비스 #창업인사이트",
+      "cards": [
+        "시니어 AI는 앱보다 가족이 연결하는 기기로 시작한다",
+        "SteffiCare 공식 표시\n기기 349유로\n월 34.99유로\n가격은 아직 최종 확정 전",
+        "창업자 에디션 300대\n2027년 1월 출시 예정\n예약은 무료이며 구속력 없음",
+        "고령자는 계정과 메뉴 없이 음성으로 사용\n가족은 앱으로 사진, 메시지, 일정과 연락처 설정",
+        "시설은 별도 대시보드 사용\n식사, 일정, 알림과 이용자 요청 관리\n의료기기나 긴급 알람은 아님",
+        "적용법\n사용자, 설정자, 지불자를 나누고\n7일 동안 설치 시간과 반복 사용을 기록"
+      ]
+    },
+    "youtube": {
+      "title": "시니어 AI는 앱이 아니라 가족이 연결하는 기기로 팔린다",
+      "hook": "고령자용 AI를 만들면서 사용자가 앱을 배우길 기다리고 있다면, 상품의 첫 화면부터 다시 봐야 합니다.",
+      "script": "고령자용 AI를 만들면서 사용자가 앱을 배우길 기다리고 있다면, 상품의 첫 화면부터 다시 봐야 합니다.\n\n독일 베를린의 SteffiCare는 스마트폰 앱만 내놓지 않았습니다. 고령자가 계정이나 메뉴 없이 이름을 불러 대화하는 탁상 기기와 가족용 앱, 돌봄 시설 직원용 대시보드를 함께 설계했습니다.\n\n공식 표시 가격은 기기 349유로 일시금과 월 34.99유로입니다. 창업자 에디션은 300대이고 2027년 1월 출시 예정입니다. 다만 예약은 무료이며 구속력이 없고 가격과 구독 조건은 아직 최종 확정 전입니다. 이 숫자를 매출이나 시장 검증으로 부르면 안 됩니다.\n\n이 상품에서 고령자는 기기를 씁니다. 가족은 앱으로 사진, 메시지, 일정과 연락처를 설정합니다. 시설에서는 직원이 대시보드로 식사, 알림과 이용자 요청을 관리합니다. 같은 AI라도 사용자와 설정자, 운영자의 화면을 나눈 겁니다.\n\n회사는 Steffi가 의료기기나 긴급 알람 시스템이 아니라고 밝힙니다. 따라서 의료 효과나 안전 성과를 주장하는 사례가 아닙니다. 현재 확인되는 돈의 포인트는 사용자가 앱을 배우는 비용을 줄이고, 가족과 시설이 반복 지원을 맡을 수 있게 한 상품 구조입니다. 실제 고객 수와 유지율은 공개되지 않았습니다.\n\n작은 사업자는 먼저 사용자, 설정자와 지불자를 따로 적어 보세요. 그다음 고령자 5명과 가족 5명에게 메뉴 없는 음성 프로토타입을 보여주고 설치 시간, 7일 반복 사용과 가족 개입 횟수를 기록합니다. 기능 목록을 늘리기 전에 누가 쉽게 쓰고 누가 계속 관리하는지 확인하는 실험입니다.\n\n출처는 설명란에 남깁니다. [SteffiCare](https://stefficare.com/), [예약 페이지](https://stefficare.com/reservierung/), [시설용 안내](https://stefficare.com/pflegeeinrichtungen/), [F4 조사](https://www.f4.fund/startups/stefficare)\n\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    }
+  },
+  "sources_used": [
+    {
+      "name": "KAT Cloud 공식 홈페이지",
+      "url": "https://katcloud.kr/"
+    },
+    {
+      "name": "KAT Cloud 공식 요금표",
+      "url": "https://katcloud.kr/pricing"
+    },
+    {
+      "name": "KAT Cloud 공식 FAQ",
+      "url": "https://katcloud.kr/faq"
+    },
+    {
+      "name": "KAT Cloud SaaS 영업 문의 활용 사례",
+      "url": "https://katcloud.kr/use-cases/saas-sales-inquiry"
+    },
+    {
+      "name": "머니투데이 KAT 에이전트 전용 통신망 보도",
+      "url": "https://www.mt.co.kr/amp/future/2026/12/22/2026122210290084622"
+    },
+    {
+      "name": "벤처스퀘어 KAT AI 통신 인프라 인터뷰",
+      "url": "https://www.venturesquare.net/1139115/"
+    },
+    {
+      "name": "SteffiCare 공식 사이트",
+      "url": "https://stefficare.com/"
+    },
+    {
+      "name": "SteffiCare 영어 제품 안내",
+      "url": "https://stefficare.com/en/"
+    },
+    {
+      "name": "SteffiCare 예약 페이지",
+      "url": "https://stefficare.com/reservierung/"
+    },
+    {
+      "name": "SteffiCare 돌봄 시설용 안내",
+      "url": "https://stefficare.com/pflegeeinrichtungen/"
+    },
+    {
+      "name": "SteffiCare 프레스 페이지",
+      "url": "https://stefficare.com/presse/"
+    },
+    {
+      "name": "SteffiCare 공식 제품 이미지",
+      "url": "https://stefficare.com/img/hero/steffi-1200.webp"
+    },
+    {
+      "name": "F4 SteffiCare 조사",
+      "url": "https://www.f4.fund/startups/stefficare"
+    },
+    {
+      "name": "Bayern Innovativ SteffiCare 인터뷰",
+      "url": "https://www.bayern-innovativ.de/en/emagazine/detail/greater-autonomy-in-old-age-how-ai-companions-can-ease-the-burden-on-older-adults"
+    },
+    {
+      "name": "Arc UI 공식 요금표",
+      "url": "https://uiarc.dev/pricing"
+    },
+    {
+      "name": "Arc UI 이용약관",
+      "url": "https://uiarc.dev/terms"
+    },
+    {
+      "name": "Arc UI 라이선스",
+      "url": "https://uiarc.dev/license"
+    },
+    {
+      "name": "Businessmaxxing UI Arc 창업자 인터뷰",
+      "url": "https://businessmaxxing.com/episode/2026-12-20-i-built-a-website-that-made-95k-in-45-days-o855ndrwoa"
+    },
+    {
+      "name": "GTMSauce UI Arc 성장 정리",
+      "url": "https://gtmsauce.com/companies/ui-arc"
+    },
+    {
+      "name": "Exa Enterprise AI for Care 공식 발표",
+      "url": "https://exawizards.com/archives/33585/"
+    },
+    {
+      "name": "CloudLabo Care AI Partner 공식 요금표",
+      "url": "https://cloudlab.co.jp/care-ai-partner"
+    },
+    {
+      "name": "일본 후생노동성 개호 인력 확보 자료",
+      "url": "https://www.mhlw.go.jp/stf/newpage_02977.html"
+    }
+  ],
+  "disclaimer": "⚠️ 본 콘텐츠는 공개된 자료를 요약과 재구성한 정보 제공용이며, 특정 수익과 투자를 보장하지 않습니다. 인용된 사례와 수치는 각 출처의 주장이며, 실행과 판단의 책임은 본인에게 있습니다. 출처는 각 항목에 표기했습니다."
+}
