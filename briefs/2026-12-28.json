@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-28",
+  "generated_at_kst": "2026-12-28T12:05:42+09:00",
+  "mode": "new",
+  "headline": "헬스케어는 기능보다 근거와 지불 경로를 묶을 때 커진다",
+  "insights": [
+    {
+      "title": "Oviva는 앱을 더하기보다 처방 가능한 정신건강 라인을 붙였다",
+      "summary": "Oviva는 2026년 12월 22일 HelloBetter 인수 계약을 발표했다. HelloBetter의 6개 프로그램은 독일 BfArM DiGA 목록에 올라 공적 건강보험 가입자가 처방으로 이용할 수 있다. 이번 거래는 새 기능을 하나 더 만드는 대신 이미 검증과 처방 경로를 가진 제품군을 기존 만성질환 관리와 연결하는 선택으로 읽힌다. 거래는 2027년 1분기 종결 예정이고 인수가격은 공개되지 않았다.",
+      "takeaway": "헬스케어 제품은 기능 목록보다 누가 처방하고 누가 비용을 내는지부터 설계한다.",
+      "source_type": "media",
+      "source_name": "HelloBetter 공식 발표와 BfArM DiGA 목록",
+      "source_url": "https://hellobetter.de/en/press/2026-22-12-en/"
+    },
+    {
+      "title": "Ravenopus는 AI 개수가 아니라 검수 가능한 결과물에 값을 매긴다",
+      "summary": "Ravenopus는 30개가 넘는 AI 에이전트를 한 명의 운영자가 조율하지만, 사람이 책임지고 읽을 수 있는 업무량을 한계로 공개한다. 72시간 성장 진단은 1,500달러, 전체 엔진은 월 2만달러부터 3개월 약정이며 월 신규 계약을 1건에서 2건으로 제한한다. 이는 회사가 공개한 가격과 운영 방식이며 매출이나 고객 성과를 뜻하지 않는다.",
+      "takeaway": "자동화 상품은 도구 수가 아니라 결과물, 검수자, 납기와 환불 조건을 가격표에 넣는다.",
+      "source_type": "blog",
+      "source_name": "Ravenopus 공식 서비스 페이지와 이용약관",
+      "source_url": "https://ravenopus.com/"
+    },
+    {
+      "title": "케어매니저 AI는 기존 시스템 위에 인수인계를 얹는다",
+      "summary": "일본 みんなのケア는 개인 월 1,480엔, 팀 직원 1명당 월 1,580엔을 받는다. 2명에서 10명이 이용하며 이용자 정보와 서류 공유, 담당자 인수인계와 편집 이력을 제공한다. 회사는 기존 개호 소프트웨어를 유지한 채 기록과 서류 초안 도구로 추가할 수 있다고 안내한다.",
+      "takeaway": "B2B 도구는 전면 교체보다 누락 비용이 큰 한 업무를 기존 흐름에 붙일 때 첫 계약이 쉬워진다.",
+      "source_type": "media",
+      "source_name": "みんなのケア 공식 페이지와 WDTT 발표",
+      "source_url": "https://www.minnanocare.jp/"
+    }
+  ],
+  "trends": [
+    {
+      "theme": "증거와 상환 경로가 디지털 헬스케어의 확장 자산이 된다",
+      "summary": "HelloBetter의 DiGA 등재와 처방 경로는 제품 기능과 별도로 의료진과 공적 건강보험에 접근하는 기반이 된다. Oviva는 이 경로를 가진 정신건강 프로그램을 기존 만성질환 관리와 연결하려 한다.",
+      "why_now": "12월 22일 인수 계약이 발표됐고, BfArM은 DiGA를 의사와 심리치료사가 처방하고 공적 건강보험이 비용을 부담하는 구조로 안내한다.",
+      "source_url": "https://hellobetter.de/en/press/2026-22-12-en/"
+    },
+    {
+      "theme": "AI 서비스의 가격이 좌석에서 검수 가능한 업무 단위로 갈린다",
+      "summary": "Ravenopus는 AI 에이전트 수를 공개하면서도 한 명의 책임자가 확인할 수 있는 결과량을 한계로 두고 진단과 월간 운영을 분리해 판다. AI 서비스 가격 연구도 유료 진단, 구축, 유지보수와 자문으로 단계를 나눠 설명한다.",
+      "why_now": "자동 생성량은 늘었지만 고객이 실제로 사는 것은 오류를 걸러낸 결과와 지속적인 운영 책임이라는 설명이 여러 가격 자료에서 반복된다.",
+      "source_url": "https://ravenopus.com/"
+    },
+    {
+      "theme": "돌봄 소프트웨어가 기존 인프라를 버리지 않는 얇은 도입으로 들어간다",
+      "summary": "일본 후생노동성은 이용자, 지자체, 개호 사업소와 의료기관 사이의 정보 공유를 개호 DX의 목표로 제시한다. みんなのケア는 기존 개호 소프트웨어를 유지한 채 기록과 서류 초안, 인수인계만 추가하는 방식으로 들어간다.",
+      "why_now": "인력 부족과 정보 공유 지연이 동시에 커지면서 전면 교체보다 현장 흐름을 끊지 않는 도입 방식이 구매 장벽을 낮춘다.",
+      "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/DX_suishin.html"
+    }
+  ],
+  "cases": [
+    {
+      "who": "Oviva와 HelloBetter, 독일과 유럽",
+      "what": "만성질환 중심의 디지털 헬스케어 기업 Oviva가 정신건강 디지털 치료제 기업 HelloBetter를 인수하기로 했다.",
+      "how": "HelloBetter는 브랜드를 유지하고, Oviva는 기존 비만과 고혈압, 제2형 당뇨병 관리에 정신건강 프로그램을 연결해 환자와 의사가 한 공급자에게서 더 많은 치료를 받는 구조를 제시했다. 계약은 2027년 1분기 종결 예정이며 인수가격은 비공개다.",
+      "numbers": "HelloBetter의 6개 프로그램이 BfArM DiGA 목록에 있고 2만 명이 넘는 의사가 처방했으며 17만5천 명 이상이 이용했다는 수치는 회사 발표와 거래 자문사 자료에 제시됐다. 회사는 상업 제품의 무작위 대조시험 30건, 양사 합산 370개가 넘는 과학 논문과 35건이 넘는 무작위 대조시험을 제시했다. 매출과 인수가격은 공개되지 않았다.",
+      "source_url": "https://hellobetter.de/en/press/2026-22-12-en/"
+    },
+    {
+      "who": "Ravenopus, 미국",
+      "what": "한 명의 운영자가 30개가 넘는 전문 AI 에이전트를 조율해 마케팅 전체 업무를 제공하는 AI 네이티브 대행사다.",
+      "how": "72시간 성장 진단으로 퍼널 분석, 우선순위 개입 세 가지와 프로토타입 설계 하나를 먼저 제공하고, 이후 전략부터 분석까지를 월간 리테이너로 운영한다. 회사는 사람이 결과물을 확인할 수 있는 한계 때문에 신규 계약을 월 1건에서 2건으로 제한한다고 설명한다.",
+      "numbers": "성장 진단 1,500달러, 전체 엔진 월 2만달러부터, 최소 3개월 약정이다. 진단은 72시간 내 납품을 약속하고 늦으면 전액 환불 조건을 둔다. 가격과 운영 방식은 회사 공개 자료이며 매출이나 고객 성과의 검증 수치가 아니다.",
+      "source_url": "https://ravenopus.com/"
+    },
+    {
+      "who": "みんなのケア와 WDTT, 일본",
+      "what": "케어매니저의 기록, 서류 초안과 담당자 인수인계를 돕는 웹 서비스다.",
+      "how": "기존 개호 소프트웨어를 교체하지 않고 회의와 면담 기록, 케어플랜 초안, 이용자 정보와 문서 공유를 추가한다. 팀 요금은 관리자 포함 2명에서 10명이 쓰고 담당자 변경 이력과 편집 이력을 확인한다.",
+      "numbers": "개인 요금은 월 1,480엔, 팀 요금은 직원 1명당 월 1,580엔이다. 2026년 12월 31일까지 조건을 충족하면 최대 2개월 무료라고 안내한다. 이용자 수와 문서 수는 회사 공개 수치이며 유료 전환율과 유지율은 확인되지 않았다.",
+      "source_url": "https://www.minnanocare.jp/"
+    }
+  ],
+  "tools": [
+    {
+      "name": "BfArM DiGA 목록",
+      "use": "디지털 치료제가 공적 건강보험 처방 경로에 들어갔는지, 안전성, 품질과 상호운용성 심사 범위를 확인한다.",
+      "source_url": "https://diga.bfarm.de/de/"
+    },
+    {
+      "name": "일본 후생노동성 개호 DX 안내",
+      "use": "개호 서비스에서 종이 정보 공유를 전자화할 때 어떤 이해관계자가 데이터를 공유하고 어떤 운영 문제를 줄이는지 확인한다.",
+      "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/DX_suishin.html"
+    },
+    {
+      "name": "Ravenopus 72시간 성장 진단",
+      "use": "큰 자동화 계약 전에 진단 결과, 납기, 환불 조건과 구현 범위를 작은 유료 상품으로 고정하는 방식을 참고한다.",
+      "source_url": "https://ravenopus.com/terms"
+    }
+  ],
+  "quote": {
+    "text": "You buy the finished work, not a seat license.",
+    "author": "Ravenopus",
+    "source_url": "https://ravenopus.com/"
+  },
+  "newsletter": {
+    "title": "헬스케어는 기능보다 근거와 지불 경로를 묶을 때 커진다",
+    "body_md": "이번 주 가장 강한 신호는 헬스케어 회사가 기능 수를 늘리는 대신 근거와 지불 경로를 묶는다는 점이다. Oviva는 12월 22일 HelloBetter 인수 계약을 발표했다. HelloBetter의 6개 프로그램은 독일 BfArM DiGA 목록에 올라 공적 건강보험 가입자가 처방으로 이용할 수 있고, 회사 발표와 거래 자문사 자료에는 2만 명이 넘는 의사가 처방했고 17만5천 명 이상이 이용했으며 상업 제품에 30건의 무작위 대조시험이 있다고 적혔다. 인수 종결은 2027년 1분기 예정이고 가격은 비공개다. 실제로 비용을 부담하는 쪽은 환자가 아니라 처방과 보험 체계다. 이번 사례를 매출 성장이나 치료 효과의 증거로 읽으면 안 된다. 거래가 끝나기 전에는 계약 상태와 공개된 근거만 기록하는 편이 안전하다. 독자는 이번 주 제품을 만들 때 기능, 근거, 처방자와 지불자를 한 장에 적고, 지불 경로가 없는 기능은 작은 실험으로 분리하면 된다."
+  },
+  "newsletter_candidates": [
+    {
+      "title": "헬스케어는 기능보다 근거와 지불 경로를 묶을 때 커진다",
+      "hook": "헬스케어 앱의 확장성은 기능 수보다 누가 처방하고 누가 비용을 부담하는지에서 갈린다.",
+      "core_claim": "Oviva와 HelloBetter의 계약은 새 기능을 추가하는 거래라기보다 BfArM 등재, 처방 경로와 임상 근거를 가진 정신건강 프로그램을 기존 만성질환 관리에 연결하는 선택이다.",
+      "primary_case": "Oviva와 HelloBetter",
+      "public_number": "HelloBetter 6개 DiGA, 2만 명 이상 의사 처방, 17만5천 명 이상 이용, 상업 제품 무작위 대조시험 30건. 양사 합산 370개 이상 논문과 35건 이상 무작위 대조시험은 회사가 제시한 수치이며 인수가격은 비공개.",
+      "payer": "독일 공적 건강보험, 의사 처방을 거친 환자 이용 구조",
+      "seven_day_action": "제품 설명서 첫 장에 이용자, 처방자, 예산 승인자와 검증할 결과를 분리해 적고, 지불 경로가 없는 기능은 별도 실험으로 떼어낸다.",
+      "source_urls": [
+        "https://hellobetter.de/en/press/2026-22-12-en/",
+        "https://www.heuking.de/en/news-events/latest-news/article/heuking-advises-majority-shareholders-of-hellobetter-on-sale-to-oviva.html",
+        "https://diga.bfarm.de/de/"
+      ]
+    },
+    {
+      "title": "AI 대행은 에이전트 수보다 검수 범위를 판다",
+      "hook": "AI를 몇 개 연결했는지가 아니라 누가 결과물을 읽고 책임지는지가 가격을 만든다.",
+      "core_claim": "Ravenopus는 30개가 넘는 AI 에이전트를 운영하지만 진단과 월간 리테이너를 결과물 단위로 판매하고, 한 명의 책임자가 확인할 수 있는 업무량에 맞춰 고객 수를 제한한다.",
+      "primary_case": "Ravenopus",
+      "public_number": "72시간 성장 진단 1,500달러, 전체 엔진 월 2만달러부터, 최소 3개월 약정, 월 신규 계약 1건에서 2건.",
+      "payer": "자금 조달을 마쳤거나 마케팅 병목을 겪는 스타트업과 중견 브랜드",
+      "seven_day_action": "내 서비스에서 72시간 안에 납품할 진단 결과물 하나를 정하고 납기, 검수 범위, 수정 횟수와 환불 기준을 가격표에 적는다.",
+      "source_urls": [
+        "https://ravenopus.com/",
+        "https://ravenopus.com/terms",
+        "https://www.useinvent.com/blog/ai-agency-pricing-what-to-charge-for-ai-services-audit-build-retainer"
+      ]
+    },
+    {
+      "title": "케어 AI는 기존 소프트웨어를 갈아엎지 않고 인수인계에 붙는다",
+      "hook": "돌봄 현장의 첫 AI 구매는 새 시스템 전체가 아니라 담당자 교체 때 사라지는 기록일 수 있다.",
+      "core_claim": "みんなのケア는 기존 개호 소프트웨어를 유지한 채 기록과 서류 초안, 팀 공유와 인수인계를 추가하고 직원 단위 가격을 제시한다.",
+      "primary_case": "みんなのケア와 WDTT",
+      "public_number": "개인 월 1,480엔, 팀 직원 1명당 월 1,580엔, 팀 규모 2명에서 10명, 2026년 12월 31일까지 조건을 충족하면 최대 2개월 무료.",
+      "payer": "개호 사업소와 복지 법인",
+      "seven_day_action": "기존 시스템을 교체하기 전에 인수인계, 가족 보고와 재확인 중 누락 비용이 큰 한 업무를 골라 일주일 동안 소요 시간과 재작업 횟수를 기록한다.",
+      "source_urls": [
+        "https://www.minnanocare.jp/",
+        "https://kyodonewsprwire.jp/release/202612071768",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/DX_suishin.html"
+      ]
+    }
+  ],
+  "variants": {
+    "blog": {
+      "title": "헬스케어는 기능보다 근거와 지불 경로를 묶을 때 커진다",
+      "body_md": "헬스케어 앱은 기능이 많다고 자동으로 팔리지 않습니다. 독일에서는 처방과 보험 상환으로 들어가는 길을 확보한 디지털 치료제 묶음 자체가 확장 자산이 됐습니다.\\n\\n12월 22일 Oviva는 정신건강 디지털 치료제 기업 HelloBetter를 인수하기로 했다고 발표했습니다. 두 회사는 아직 독립적으로 운영 중이고 거래는 2027년 1분기 종결 예정이며, 인수가격은 공개하지 않았습니다. HelloBetter는 우울, 불안, 공황, 스트레스, 번아웃과 수면 문제를 다루는 프로그램을 운영합니다. 그중 6개는 독일 BfArM의 DiGA 목록에 올라 의사나 심리치료사의 처방으로 공적 건강보험 가입자가 이용할 수 있습니다.\\n\\n공식 발표와 HelloBetter 대주주 측 거래 자문사 자료를 대조하면 2만 명이 넘는 의사가 이 프로그램을 처방했고 17만5천 명 이상이 이용했습니다. HelloBetter 상업 제품에는 30건의 무작위 대조시험이 있고, Oviva와 합친 근거는 370개가 넘는 과학 논문과 35건이 넘는 무작위 대조시험으로 제시됐습니다. 이 숫자는 회사와 자문사가 공개한 수치이며 합병 뒤 매출이나 치료 효과를 뜻하지 않습니다.\\n\\n돈의 흐름을 보면 핵심이 선명합니다. 사용자는 앱을 내려받는 사람이고, 의사는 처방을 결정하며, 실제 비용은 공적 건강보험이 부담합니다. 따라서 Oviva가 가져오는 것은 프로그램 하나가 아니라 처방할 이유, 보험이 지불할 수 있는 자격, 의료진이 이미 알고 있는 브랜드와 환자 접점입니다. 이 거래가 성공한다고 단정할 수는 없지만, 규제 시장에서 기능 개발만 반복하는 것보다 검증과 유통 경로를 묶는 편이 확장 논리를 만들기 쉽다는 해석은 가능합니다.\\n\\n작은 사업자도 두 가지를 바로 적용할 수 있습니다. 첫째, 가격표 앞에 지불자를 적으세요. 환자, 가족, 병원, 보험사 중 누가 예산을 승인하는지 모르면 기능 설명이 길어져도 결제가 늦어집니다. 둘째, 근거를 기능 목록과 분리해 쌓으세요. 어떤 사용자가 어떤 처방 또는 운영 조건에서 어떤 결과를 확인했는지 기록하고, 아직 확인되지 않은 효과는 약속하지 않습니다. 규제와 자격이 필요한 영역은 현장 전문가와 범위를 먼저 확인해야 합니다.\\n\\n기능은 복사될 수 있지만 근거와 지불 경로는 시간이 걸려 쌓입니다. 헬스케어 창업에서 먼저 설계할 것은 새 화면이 아니라 누가 믿고, 누가 처방하고, 누가 돈을 내는지 이어지는 구조입니다.\\n\\n출처\\n- [HelloBetter 공식 발표](https://hellobetter.de/en/press/2026-22-12-en/)\\n- [HEUKING 거래 확인](https://www.heuking.de/en/news-events/latest-news/article/heuking-advises-majority-shareholders-of-hellobetter-on-sale-to-oviva.html)\\n- [BfArM DiGA 목록](https://diga.bfarm.de/de/)\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    },
+    "threads": [
+      "앱 기능을 늘리는 것보다 처방과 보험 상환 경로를 확보하는 일이 더 오래 걸립니다. Oviva는 12월 22일 HelloBetter 인수 계약을 발표했습니다. HelloBetter의 6개 프로그램은 독일 BfArM DiGA 목록에 있고, 공적 건강보험 가입자가 처방으로 이용합니다. 회사 발표 기준 2만 명이 넘는 의사가 처방했고 17만5천 명 이상이 이용했습니다. 헬스케어에서 확장 자산은 화면이 아니라 근거와 지불 경로입니다.",
+      "거래는 2027년 1분기 종결 예정이며 가격은 비공개입니다. HelloBetter 상업 제품에는 무작위 대조시험 30건이 있고, 두 회사 합산 근거는 370개가 넘는 논문과 35건이 넘는 무작위 대조시험으로 제시됐습니다. 제품을 만들 때 기능, 근거, 처방자와 지불자를 한 장에 적고, 확인되지 않은 효과는 가격표에 넣지 마세요. 출처: [HelloBetter](https://hellobetter.de/en/press/2026-22-12-en/), [HEUKING](https://www.heuking.de/en/news-events/latest-news/article/heuking-advises-majority-shareholders-of-hellobetter-on-sale-to-oviva.html), [BfArM](https://diga.bfarm.de/de/)\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    ],
+    "instagram": {
+      "caption": "헬스케어는 기능보다 근거와 지불 경로를 묶을 때 커집니다.\\n\\nOviva는 12월 22일 HelloBetter 인수 계약을 발표했습니다. HelloBetter의 6개 프로그램은 독일 BfArM DiGA 목록에 올라 있고, 공적 건강보험 가입자가 처방으로 이용할 수 있습니다. 회사 발표와 거래 자문사 자료에는 2만 명이 넘는 의사가 처방했고 17만5천 명 이상이 이용했으며, 상업 제품에 무작위 대조시험 30건이 있다고 적혀 있습니다.\\n\\n거래 종결은 2027년 1분기 예정이고 인수가격은 비공개입니다. 헬스케어 제품을 만든다면 기능, 근거, 처방자와 지불자를 한 장에 적는 것부터 시작하세요.\\n\\n출처: HelloBetter 공식 발표, HEUKING 거래 확인, BfArM DiGA 목록\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)",
+      "hashtags": "#비즈니스인사이트 #헬스케어비즈니스 #디지털헬스케어 #시니어비즈니스 #가격전략 #창업인사이트",
+      "cards": [
+        "헬스케어는 기능보다 근거와 지불 경로를 먼저 설계합니다",
+        "Oviva가 HelloBetter 인수 계약 발표\\n거래 종결 예정 2027년 1분기\\n인수가격은 비공개",
+        "HelloBetter의 6개 프로그램\\n독일 BfArM DiGA 목록\\n공적 건강보험 처방 경로",
+        "2만 명 이상 의사 처방\\n17만5천 명 이상 이용\\n회사와 거래 자문사가 공개한 수치",
+        "상업 제품 무작위 대조시험 30건\\n양사 합산 370개 이상 논문\\n35건 이상 무작위 대조시험",
+        "적용법\\n지불자, 처방자, 근거와 확인할 결과를 한 장에 적기"
+      ]
+    },
+    "youtube": {
+      "title": "헬스케어 앱은 기능보다 보험과 근거를 먼저 만든다",
+      "hook": "좋은 앱을 만드는 것보다 보험이 지불하는 경로를 만드는 일이 더 어렵습니다.",
+      "script": "좋은 앱을 만드는 것보다 보험이 지불하는 경로를 만드는 일이 더 어렵습니다.\\n\\n2026년 12월 22일, 디지털 헬스케어 기업 Oviva가 정신건강 디지털 치료제 기업 HelloBetter를 인수하기로 했다고 발표했습니다. 거래는 아직 끝나지 않았습니다. 2027년 1분기 종결 예정이고 인수가격은 공개되지 않았습니다.\\n\\nHelloBetter는 우울, 불안, 공황, 스트레스와 수면 문제를 다루는 온라인 치료 프로그램을 운영합니다. 그중 6개는 독일 BfArM의 DiGA 목록에 올라 있습니다. 이 목록에 오른 제품은 의사나 심리치료사가 처방할 수 있고, 공적 건강보험이 비용을 부담하는 구조입니다.\\n\\n회사 발표와 거래 자문사 자료에 따르면 HelloBetter 프로그램은 2만 명이 넘는 의사가 처방했고 17만5천 명 이상이 이용했습니다. 상업 제품에는 무작위 대조시험 30건이 있고, Oviva와 합친 근거는 370개가 넘는 과학 논문과 35건이 넘는 무작위 대조시험으로 제시됐습니다. 다만 이 수치는 회사와 자문사가 공개한 자료이고, 합병 뒤 매출이나 치료 효과를 보장하는 숫자는 아닙니다.\\n\\n여기서 돈의 흐름을 보겠습니다. 사용자는 앱을 쓰지만 비용을 내는 주체는 공적 건강보험입니다. 의사는 처방을 결정하고, 규제기관의 목록과 임상 근거가 제품이 유통되는 문을 엽니다. Oviva가 확보하려는 것은 단순한 앱 하나가 아니라 정신건강 영역으로 이어지는 처방 경로와 검증 자료입니다.\\n\\n작은 사업자도 이 구조를 적용할 수 있습니다. 가격표를 만들기 전에 이용자, 처방자, 예산 승인자와 검증할 결과를 따로 적으세요. 기능이 많아도 지불자가 보이지 않으면 구매 검토가 길어집니다. 반대로 한 가지 결과를 어떤 조건에서 확인할지 정해 두면 작은 실험으로 다음 계약을 만들 수 있습니다.\\n\\n헬스케어에서 기능은 복사되지만 근거와 지불 경로는 시간이 걸려 쌓입니다. 오늘 제품 설명서 첫 장에는 새 기능보다 누가 믿고, 누가 처방하고, 누가 돈을 내는지 먼저 적어 보세요.\\n\\n출처는 HelloBetter 공식 발표, HEUKING 거래 확인과 독일 BfArM DiGA 목록입니다.\\n\\n[그사이의 돈 되는 레터 무료 구독하기](https://maily.so/boomyboom)"
+    }
+  },
+  "sources_used": [
+    {
+      "name": "HelloBetter 공식 인수 발표",
+      "url": "https://hellobetter.de/en/press/2026-22-12-en/"
+    },
+    {
+      "name": "HEUKING HelloBetter 거래 자문 공개",
+      "url": "https://www.heuking.de/en/news-events/latest-news/article/heuking-advises-majority-shareholders-of-hellobetter-on-sale-to-oviva.html"
+    },
+    {
+      "name": "독일 BfArM DiGA 목록",
+      "url": "https://diga.bfarm.de/de/"
+    },
+    {
+      "name": "Ravenopus 공식 서비스 페이지",
+      "url": "https://ravenopus.com/"
+    },
+    {
+      "name": "Ravenopus 이용약관",
+      "url": "https://ravenopus.com/terms"
+    },
+    {
+      "name": "みんなのケア 공식 페이지",
+      "url": "https://www.minnanocare.jp/"
+    },
+    {
+      "name": "WDTT みんなのケア 발표",
+      "url": "https://kyodonewsprwire.jp/release/202612071768"
+    },
+    {
+      "name": "일본 후생노동성 개호 DX 안내",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/DX_suishin.html"
+    },
+    {
+      "name": "Invent AI 서비스 가격 정리",
+      "url": "https://www.useinvent.com/blog/ai-agency-pricing-what-to-charge-for-ai-services-audit-build-retainer"
+    }
+  ],
+  "disclaimer": "⚠️ 본 콘텐츠는 공개된 자료를 요약하고 재구성한 정보 제공용이며, 특정 수익이나 투자를 보장하지 않습니다. 인용된 사례와 수치는 각 출처의 주장일 수 있으며, 실행과 판단의 책임은 본인에게 있습니다."
+}
